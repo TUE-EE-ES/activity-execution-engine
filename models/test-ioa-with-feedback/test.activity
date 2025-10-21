@@ -1,0 +1,24 @@
+activity ProcessProduct {
+
+	actions {
+		CTurner: claim Turner
+		CBelt : claim Belt
+		CPickPlace : claim PickPlace
+
+		EnableBelt: Belt.motor.enable
+		DisableBelt: Belt.motor.disable
+		TurnerGrip: Turner.gripper.grab
+		TurnerLeft: Turner.turner.flip_left
+		PPGrab: PickPlace.vacuum.grab
+		GrabFeedback: PickPlace.vacuum.grabResult
+		PPUngrab: PickPlace.vacuum.ungrab
+
+		RTurner: release Turner
+		RBelt : release Belt
+		RPickPlace : release PickPlace
+	}
+	action flow {
+		CBelt	-> EnableBelt -> CTurner -> TurnerGrip -> TurnerLeft ->RTurner -> DisableBelt -> RBelt -> CPickPlace -> PPGrab -> GrabFeedback -> PPUngrab -> RPickPlace
+	}
+}
+

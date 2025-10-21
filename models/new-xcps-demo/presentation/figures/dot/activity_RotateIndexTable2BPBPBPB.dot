@@ -1,0 +1,19 @@
+digraph RotateIndexTable2BPBPBPB {
+    N673 [label="C1" tooltip="claim IndexingTable2" shape=box style=filled fillcolor=deepskyblue];
+    N674 [label="A1" tooltip="IndexingTable2.aligner.alignWithBelt" shape=ellipse style=filled fillcolor=gold];
+    N677 [label="A1" tooltip="IndexingTable2.aligner.alignWithOther" shape=ellipse style=filled fillcolor=gold];
+    N678 [label="A1" tooltip="IndexingTable2.aligner.alignWithBelt" shape=ellipse style=filled fillcolor=gold];
+    N681 [label="A1" tooltip="IndexingTable2.aligner.alignWithOther" shape=ellipse style=filled fillcolor=gold];
+    N682 [label="A1" tooltip="IndexingTable2.aligner.alignWithBelt" shape=ellipse style=filled fillcolor=gold];
+    N685 [label="A1" tooltip="IndexingTable2.aligner.alignWithOther" shape=ellipse style=filled fillcolor=gold];
+    N686 [label="A1" tooltip="IndexingTable2.aligner.alignWithBelt" shape=ellipse style=filled fillcolor=gold];
+    N687 [label="R1" tooltip="release IndexingTable2" shape=box style=filled fillcolor=darkolivegreen1];
+    N673 -> N674;
+    N674 -> N677;
+    N677 -> N678;
+    N678 -> N681;
+    N681 -> N682;
+    N682 -> N685;
+    N685 -> N686;
+    N686 -> N687;
+}

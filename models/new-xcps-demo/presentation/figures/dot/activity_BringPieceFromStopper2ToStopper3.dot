@@ -1,0 +1,15 @@
+digraph BringPieceFromStopper2ToStopper3 {
+    N231 [label="CBelt2" tooltip="claim Belt2" shape=box style=filled fillcolor=deepskyblue];
+    N232 [label="Stop3Enable" tooltip="Belt2.stopper3.enable" shape=ellipse style=filled fillcolor=gold];
+    N234 [label="Belt2Enable" tooltip="Belt2.motor.enable" shape=ellipse style=filled fillcolor=gold];
+    N236 [label="Belt2Move" tooltip="Belt2.area.traverseLong" shape=ellipse style=filled fillcolor=gold];
+    N235 [label="Belt2Disable" tooltip="Belt2.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N233 [label="Stop3Disable" tooltip="Belt2.stopper3.disable" shape=ellipse style=filled fillcolor=gold];
+    N237 [label="RBelt2" tooltip="release Belt2" shape=box style=filled fillcolor=darkolivegreen1];
+    N231 -> N232;
+    N232 -> N234;
+    N234 -> N236;
+    N236 -> N235;
+    N235 -> N233;
+    N233 -> N237;
+}

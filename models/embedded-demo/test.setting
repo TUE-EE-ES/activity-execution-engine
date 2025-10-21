@@ -1,0 +1,36 @@
+import "test.machine"
+
+Led1.ledLight {
+	Timings {
+		turnOnRed = 2
+		turnOffRed = 2
+		turnOnGreen = 1
+		turnOffGreen = 1
+	}
+}
+
+Led2.ledLight {
+	Timings {
+		turnOnRed = 2
+		turnOffRed = 2
+		turnOnGreen = 1
+		turnOffGreen = 1
+	}
+}
+Led3.ledLight {
+	Timings {
+		turnOnRed = 2
+		turnOffRed = 2
+		turnOnGreen = 1
+		turnOffGreen = 1
+	}
+}
+Led4.ledLight {
+	Timings {
+		turnOnRed = 2
+		turnOffRed = 2
+		turnOnGreen = 1
+		turnOffGreen = 1
+	}
+}
+

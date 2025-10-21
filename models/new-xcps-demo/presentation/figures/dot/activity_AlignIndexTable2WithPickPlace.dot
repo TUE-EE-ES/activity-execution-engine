@@ -1,0 +1,7 @@
+digraph AlignIndexTable2WithPickPlace {
+    N255 [label="C1" tooltip="claim IndexingTable2" shape=box style=filled fillcolor=deepskyblue];
+    N256 [label="A1" tooltip="IndexingTable2.aligner.alignWithOther" shape=ellipse style=filled fillcolor=gold];
+    N257 [label="R1" tooltip="release IndexingTable2" shape=box style=filled fillcolor=darkolivegreen1];
+    N255 -> N256;
+    N256 -> N257;
+}

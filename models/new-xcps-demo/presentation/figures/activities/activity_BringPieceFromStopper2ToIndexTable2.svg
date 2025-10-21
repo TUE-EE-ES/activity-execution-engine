@@ -1,0 +1,313 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="604pt" height="836pt" viewBox="0.00 0.00 604.25 836.00">
+<g id="graph0" class="graph" transform="translate(4,832) scale(1)" data-name="BringPieceFromStopper2ToIndexTable2">
+
+<polygon fill="white" stroke="none" points="-4,4 -4,-832 600.25,-832 600.25,4 -4,4" style=""/>
+<!-- N274 -->
+<g id="node1" class="node" pointer-events="visible" data-name="N274">
+
+<g id="a_node1"><a xlink:title="claim IndexingTable2" style="">
+<polygon fill="deepskyblue" stroke="black" points="108.46,-468 44.04,-468 44.04,-432 108.46,-432 108.46,-468" style=""/>
+<text text-anchor="middle" x="76.25" y="-445.8" font-family="Times,serif" font-size="14.00" style="">CTable2</text>
+</a>
+</g>
+</g>
+<!-- N276 -->
+<g id="node9" class="node" pointer-events="visible" data-name="N276">
+
+<g id="a_node9"><a xlink:title="Belt2.motor.enable" style="">
+<ellipse fill="gold" stroke="black" cx="354.25" cy="-378" rx="58.54" ry="18" style=""/>
+<text text-anchor="middle" x="354.25" y="-373.8" font-family="Times,serif" font-size="14.00" style="">Belt2Enable</text>
+</a>
+</g>
+</g>
+<!-- N274&#45;&gt;N276 -->
+<g id="edge5" class="edge" data-name="N274-&gt;N276">
+
+<path fill="none" stroke="black" d="M108.96,-440.76C155.78,-428.97 242.53,-407.13 299.31,-392.83" style=""/>
+<polygon fill="black" stroke="black" points="299.93,-396.29 308.78,-390.45 298.22,-389.5 299.93,-396.29" style=""/>
+</g>
+<!-- N279 -->
+<g id="node12" class="node" pointer-events="visible" data-name="N279">
+
+<g id="a_node12"><a xlink:title="Switch2.switch.enable" style="">
+<ellipse fill="gold" stroke="black" cx="326.25" cy="-162" rx="69.5" ry="18" style=""/>
+<text text-anchor="middle" x="326.25" y="-157.8" font-family="Times,serif" font-size="14.00" style="">Switch2Enable</text>
+</a>
+</g>
+</g>
+<!-- N274&#45;&gt;N279 -->
+<g id="edge4" class="edge" data-name="N274-&gt;N279">
+
+<path fill="none" stroke="black" d="M89.47,-431.75C119.93,-392.29 198.03,-292.96 270.25,-216 279.36,-206.28 289.86,-196.11 299.28,-187.31" style=""/>
+<polygon fill="black" stroke="black" points="301.48,-190.04 306.45,-180.68 296.73,-184.9 301.48,-190.04" style=""/>
+</g>
+<!-- N282 -->
+<g id="node13" class="node" pointer-events="visible" data-name="N282">
+
+<g id="a_node13"><a xlink:title="release Belt2" style="">
+<polygon fill="#caff70" stroke="black" points="521.92,-108 466.58,-108 466.58,-72 521.92,-72 521.92,-108" style=""/>
+<text text-anchor="middle" x="494.25" y="-85.8" font-family="Times,serif" font-size="14.00" style="">RBelt2</text>
+</a>
+</g>
+</g>
+<!-- N274&#45;&gt;N282 -->
+<g id="edge1" class="edge" data-name="N274-&gt;N282">
+
+<path fill="none" stroke="black" d="M80.49,-431.84C94.38,-379.43 143.68,-220.4 247.25,-144 263.9,-131.72 390.17,-108.75 455.43,-97.52" style=""/>
+<polygon fill="black" stroke="black" points="455.74,-101.02 465,-95.89 454.56,-94.12 455.74,-101.02" style=""/>
+</g>
+<!-- N281 -->
+<g id="node14" class="node" pointer-events="visible" data-name="N281">
+
+<g id="a_node14"><a xlink:title="Switch2.switch.disable" style="">
+<ellipse fill="gold" stroke="black" cx="313.25" cy="-90" rx="72.38" ry="18" style=""/>
+<text text-anchor="middle" x="313.25" y="-85.8" font-family="Times,serif" font-size="14.00" style="">Switch2Disable</text>
+</a>
+</g>
+</g>
+<!-- N274&#45;&gt;N281 -->
+<g id="edge2" class="edge" data-name="N274-&gt;N281">
+
+<path fill="none" stroke="black" d="M68.56,-431.91C57.45,-405.62 38.25,-353.45 38.25,-307 38.25,-307 38.25,-307 38.25,-233 38.25,-184.31 176.06,-133.4 256.57,-107.81" style=""/>
+<polygon fill="black" stroke="black" points="257.59,-111.15 266.08,-104.82 255.5,-104.47 257.59,-111.15" style=""/>
+</g>
+<!-- N280 -->
+<g id="node15" class="node" pointer-events="visible" data-name="N280">
+
+<g id="a_node15"><a xlink:title="release IndexingTable2" style="">
+<polygon fill="#caff70" stroke="black" points="210.46,-108 146.04,-108 146.04,-72 210.46,-72 210.46,-108" style=""/>
+<text text-anchor="middle" x="178.25" y="-85.8" font-family="Times,serif" font-size="14.00" style="">RTable2</text>
+</a>
+</g>
+</g>
+<!-- N274&#45;&gt;N280 -->
+<g id="edge3" class="edge" data-name="N274-&gt;N280">
+
+<path fill="none" stroke="black" d="M54.58,-431.62C44.03,-422.12 31.99,-409.54 24.25,-396 3.9,-360.44 0.25,-347.97 0.25,-307 0.25,-307 0.25,-307 0.25,-233 0.25,-192.03 -3.72,-173.94 24.25,-144 52.86,-113.37 99.98,-100.44 134.57,-94.98" style=""/>
+<polygon fill="black" stroke="black" points="134.86,-98.48 144.28,-93.62 133.89,-91.55 134.86,-98.48" style=""/>
+</g>
+<!-- N275 -->
+<g id="node2" class="node" pointer-events="visible" data-name="N275">
+
+<g id="a_node2"><a xlink:title="claim Switch2" style="">
+<polygon fill="deepskyblue" stroke="black" points="555.98,-468 484.52,-468 484.52,-432 555.98,-432 555.98,-468" style=""/>
+<text text-anchor="middle" x="520.25" y="-445.8" font-family="Times,serif" font-size="14.00" style="">CSwitch2</text>
+</a>
+</g>
+</g>
+<!-- N275&#45;&gt;N276 -->
+<g id="edge10" class="edge" data-name="N275-&gt;N276">
+
+<path fill="none" stroke="black" d="M484.23,-433.81C458.89,-423.13 424.84,-408.77 397.95,-397.43" style=""/>
+<polygon fill="black" stroke="black" points="399.62,-394.34 389.05,-393.68 396.9,-400.79 399.62,-394.34" style=""/>
+</g>
+<!-- N275&#45;&gt;N279 -->
+<g id="edge9" class="edge" data-name="N275-&gt;N279">
+
+<path fill="none" stroke="black" d="M517.35,-431.65C509.56,-389.79 484.6,-281.89 425.25,-216 412.05,-201.35 393.83,-190 376.61,-181.63" style=""/>
+<polygon fill="black" stroke="black" points="378.56,-178.68 368.01,-177.68 375.63,-185.04 378.56,-178.68" style=""/>
+</g>
+<!-- N275&#45;&gt;N282 -->
+<g id="edge6" class="edge" data-name="N275-&gt;N282">
+
+<path fill="none" stroke="black" d="M541.92,-431.62C552.46,-422.12 564.5,-409.54 572.25,-396 592.59,-360.44 596.25,-347.97 596.25,-307 596.25,-307 596.25,-307 596.25,-233 596.25,-192.03 596.01,-177.37 572.25,-144 561.99,-129.59 546.49,-117.9 532.01,-109.2" style=""/>
+<polygon fill="black" stroke="black" points="533.96,-106.29 523.54,-104.41 530.51,-112.38 533.96,-106.29" style=""/>
+</g>
+<!-- N275&#45;&gt;N281 -->
+<g id="edge7" class="edge" data-name="N275-&gt;N281">
+
+<path fill="none" stroke="black" d="M525.98,-431.75C542.53,-378.38 583.76,-215.28 496.25,-144 466.51,-119.78 426.17,-106.63 390.93,-99.48" style=""/>
+<polygon fill="black" stroke="black" points="391.65,-96.06 381.18,-97.65 390.36,-102.94 391.65,-96.06" style=""/>
+</g>
+<!-- N275&#45;&gt;N280 -->
+<g id="edge8" class="edge" data-name="N275-&gt;N280">
+
+<path fill="none" stroke="black" d="M519.28,-431.61C515.36,-379.23 496.19,-221.81 405.25,-144 345.57,-92.94 308.24,-127.82 232.25,-108 228.89,-107.12 225.42,-106.16 221.95,-105.16" style=""/>
+<polygon fill="black" stroke="black" points="222.97,-101.81 212.39,-102.3 220.96,-108.52 222.97,-101.81" style=""/>
+</g>
+<!-- N266 -->
+<g id="node3" class="node" pointer-events="visible" data-name="N266">
+
+<g id="a_node3"><a xlink:title="claim Belt2" style="">
+<polygon fill="deepskyblue" stroke="black" points="293.92,-828 238.58,-828 238.58,-792 293.92,-792 293.92,-828" style=""/>
+<text text-anchor="middle" x="266.25" y="-805.8" font-family="Times,serif" font-size="14.00" style="">CBelt2</text>
+</a>
+</g>
+</g>
+<!-- N267 -->
+<g id="node4" class="node" pointer-events="visible" data-name="N267">
+
+<g id="a_node4"><a xlink:title="Belt2.stopper3.enable" style="">
+<ellipse fill="gold" stroke="black" cx="266.25" cy="-738" rx="60.27" ry="18" style=""/>
+<text text-anchor="middle" x="266.25" y="-733.8" font-family="Times,serif" font-size="14.00" style="">Stop3Enable</text>
+</a>
+</g>
+</g>
+<!-- N266&#45;&gt;N267 -->
+<g id="edge11" class="edge" data-name="N266-&gt;N267">
+
+<path fill="none" stroke="black" d="M266.25,-791.7C266.25,-784.41 266.25,-775.73 266.25,-767.54" style=""/>
+<polygon fill="black" stroke="black" points="269.75,-767.62 266.25,-757.62 262.75,-767.62 269.75,-767.62" style=""/>
+</g>
+<!-- N268 -->
+<g id="node5" class="node" pointer-events="visible" data-name="N268">
+
+<g id="a_node5"><a xlink:title="Belt2.motor.enable" style="">
+<ellipse fill="gold" stroke="black" cx="266.25" cy="-666" rx="58.54" ry="18" style=""/>
+<text text-anchor="middle" x="266.25" y="-661.8" font-family="Times,serif" font-size="14.00" style="">Belt2Enable</text>
+</a>
+</g>
+</g>
+<!-- N267&#45;&gt;N268 -->
+<g id="edge12" class="edge" data-name="N267-&gt;N268">
+
+<path fill="none" stroke="black" d="M266.25,-719.7C266.25,-712.41 266.25,-703.73 266.25,-695.54" style=""/>
+<polygon fill="black" stroke="black" points="269.75,-695.62 266.25,-685.62 262.75,-695.62 269.75,-695.62" style=""/>
+</g>
+<!-- N269 -->
+<g id="node6" class="node" pointer-events="visible" data-name="N269">
+
+<g id="a_node6"><a xlink:title="Belt2.area.traverseDuration3" style="">
+<ellipse fill="gold" stroke="black" cx="266.25" cy="-594" rx="54.48" ry="18" style=""/>
+<text text-anchor="middle" x="266.25" y="-589.8" font-family="Times,serif" font-size="14.00" style="">Belt2Move</text>
+</a>
+</g>
+</g>
+<!-- N268&#45;&gt;N269 -->
+<g id="edge13" class="edge" data-name="N268-&gt;N269">
+
+<path fill="none" stroke="black" d="M266.25,-647.7C266.25,-640.41 266.25,-631.73 266.25,-623.54" style=""/>
+<polygon fill="black" stroke="black" points="269.75,-623.62 266.25,-613.62 262.75,-623.62 269.75,-623.62" style=""/>
+</g>
+<!-- N270 -->
+<g id="node7" class="node" pointer-events="visible" data-name="N270">
+
+<g id="a_node7"><a xlink:title="Belt2.motor.disable" style="">
+<ellipse fill="gold" stroke="black" cx="266.25" cy="-522" rx="61.41" ry="18" style=""/>
+<text text-anchor="middle" x="266.25" y="-517.8" font-family="Times,serif" font-size="14.00" style="">Belt2Disable</text>
+</a>
+</g>
+</g>
+<!-- N269&#45;&gt;N270 -->
+<g id="edge14" class="edge" data-name="N269-&gt;N270">
+
+<path fill="none" stroke="black" d="M266.25,-575.7C266.25,-568.41 266.25,-559.73 266.25,-551.54" style=""/>
+<polygon fill="black" stroke="black" points="269.75,-551.62 266.25,-541.62 262.75,-551.62 269.75,-551.62" style=""/>
+</g>
+<!-- N271 -->
+<g id="node8" class="node" pointer-events="visible" data-name="N271">
+
+<g id="a_node8"><a xlink:title="Belt2.stopper3.disable" style="">
+<ellipse fill="gold" stroke="black" cx="266.25" cy="-450" rx="63.15" ry="18" style=""/>
+<text text-anchor="middle" x="266.25" y="-445.8" font-family="Times,serif" font-size="14.00" style="">Stop3Disable</text>
+</a>
+</g>
+</g>
+<!-- N270&#45;&gt;N271 -->
+<g id="edge15" class="edge" data-name="N270-&gt;N271">
+
+<path fill="none" stroke="black" d="M266.25,-503.7C266.25,-496.41 266.25,-487.73 266.25,-479.54" style=""/>
+<polygon fill="black" stroke="black" points="269.75,-479.62 266.25,-469.62 262.75,-479.62 269.75,-479.62" style=""/>
+</g>
+<!-- N271&#45;&gt;N276 -->
+<g id="edge20" class="edge" data-name="N271-&gt;N276">
+
+<path fill="none" stroke="black" d="M286.66,-432.76C298.1,-423.66 312.56,-412.16 325.17,-402.13" style=""/>
+<polygon fill="black" stroke="black" points="327.12,-405.05 332.76,-396.09 322.76,-399.58 327.12,-405.05" style=""/>
+</g>
+<!-- N271&#45;&gt;N279 -->
+<g id="edge19" class="edge" data-name="N271-&gt;N279">
+
+<path fill="none" stroke="black" d="M264.39,-431.59C260.84,-391.82 255.83,-291.87 285.25,-216 289.1,-206.07 295.44,-196.46 301.99,-188.22" style=""/>
+<polygon fill="black" stroke="black" points="304.58,-190.59 308.39,-180.7 299.24,-186.05 304.58,-190.59" style=""/>
+</g>
+<!-- N271&#45;&gt;N282 -->
+<g id="edge16" class="edge" data-name="N271-&gt;N282">
+
+<path fill="none" stroke="black" d="M325.01,-442.97C358.02,-436.55 397.43,-423.31 422.25,-396 494.15,-316.87 498.09,-179.49 496.04,-119.93" style=""/>
+<polygon fill="black" stroke="black" points="499.54,-119.79 495.6,-109.96 492.54,-120.1 499.54,-119.79" style=""/>
+</g>
+<!-- N271&#45;&gt;N281 -->
+<g id="edge17" class="edge" data-name="N271-&gt;N281">
+
+<path fill="none" stroke="black" d="M250.13,-432.19C227.82,-407.09 190.25,-357.33 190.25,-307 190.25,-307 190.25,-307 190.25,-233 190.25,-180.16 239.52,-137.32 275.69,-113" style=""/>
+<polygon fill="black" stroke="black" points="277.28,-116.13 283.76,-107.75 273.47,-110.26 277.28,-116.13" style=""/>
+</g>
+<!-- N271&#45;&gt;N280 -->
+<g id="edge18" class="edge" data-name="N271-&gt;N280">
+
+<path fill="none" stroke="black" d="M240.95,-433.16C207.36,-409.94 152.25,-363.27 152.25,-307 152.25,-307 152.25,-307 152.25,-233 152.25,-192.91 162.4,-147.48 170.02,-119.03" style=""/>
+<polygon fill="black" stroke="black" points="173.29,-120.33 172.58,-109.76 166.54,-118.46 173.29,-120.33" style=""/>
+</g>
+<!-- N277 -->
+<g id="node10" class="node" pointer-events="visible" data-name="N277">
+
+<g id="a_node10"><a xlink:title="Belt2.area.traverseDuration1" style="">
+<ellipse fill="gold" stroke="black" cx="354.25" cy="-306" rx="54.48" ry="18" style=""/>
+<text text-anchor="middle" x="354.25" y="-301.8" font-family="Times,serif" font-size="14.00" style="">Belt2Move</text>
+</a>
+</g>
+</g>
+<!-- N276&#45;&gt;N277 -->
+<g id="edge21" class="edge" data-name="N276-&gt;N277">
+
+<path fill="none" stroke="black" d="M354.25,-359.7C354.25,-352.41 354.25,-343.73 354.25,-335.54" style=""/>
+<polygon fill="black" stroke="black" points="357.75,-335.62 354.25,-325.62 350.75,-335.62 357.75,-335.62" style=""/>
+</g>
+<!-- N278 -->
+<g id="node11" class="node" pointer-events="visible" data-name="N278">
+
+<g id="a_node11"><a xlink:title="Belt2.motor.disable" style="">
+<ellipse fill="gold" stroke="black" cx="355.25" cy="-234" rx="61.41" ry="18" style=""/>
+<text text-anchor="middle" x="355.25" y="-229.8" font-family="Times,serif" font-size="14.00" style="">Belt2Disable</text>
+</a>
+</g>
+</g>
+<!-- N277&#45;&gt;N278 -->
+<g id="edge22" class="edge" data-name="N277-&gt;N278">
+
+<path fill="none" stroke="black" d="M354.5,-287.7C354.6,-280.41 354.72,-271.73 354.84,-263.54" style=""/>
+<polygon fill="black" stroke="black" points="358.34,-263.67 354.98,-253.62 351.34,-263.57 358.34,-263.67" style=""/>
+</g>
+<!-- N278&#45;&gt;N279 -->
+<g id="edge23" class="edge" data-name="N278-&gt;N279">
+
+<path fill="none" stroke="black" d="M348.08,-215.7C344.95,-208.15 341.21,-199.12 337.72,-190.68" style=""/>
+<polygon fill="black" stroke="black" points="340.97,-189.4 333.91,-181.5 334.51,-192.08 340.97,-189.4" style=""/>
+</g>
+<!-- N279&#45;&gt;N282 -->
+<g id="edge24" class="edge" data-name="N279-&gt;N282">
+
+<path fill="none" stroke="black" d="M361.88,-146.15C389.46,-134.66 427.61,-118.77 455.87,-106.99" style=""/>
+<polygon fill="black" stroke="black" points="456.89,-110.36 464.77,-103.28 454.2,-103.9 456.89,-110.36" style=""/>
+</g>
+<!-- N279&#45;&gt;N281 -->
+<g id="edge25" class="edge" data-name="N279-&gt;N281">
+
+<path fill="none" stroke="black" d="M323.03,-143.7C321.66,-136.32 320.03,-127.52 318.49,-119.25" style=""/>
+<polygon fill="black" stroke="black" points="321.97,-118.79 316.7,-109.59 315.09,-120.06 321.97,-118.79" style=""/>
+</g>
+<!-- N279&#45;&gt;N280 -->
+<g id="edge26" class="edge" data-name="N279-&gt;N280">
+
+<path fill="none" stroke="black" d="M293.77,-145.64C272.44,-135.55 244.32,-122.25 221.16,-111.29" style=""/>
+<polygon fill="black" stroke="black" points="222.81,-108.21 212.28,-107.09 219.82,-114.53 222.81,-108.21" style=""/>
+</g>
+<!-- N283 -->
+<g id="node16" class="node" pointer-events="visible" data-name="N283">
+
+<g id="a_node16"><a xlink:title="release Switch2" style="">
+<polygon fill="#caff70" stroke="black" points="348.98,-36 277.52,-36 277.52,0 348.98,0 348.98,-36" style=""/>
+<text text-anchor="middle" x="313.25" y="-13.8" font-family="Times,serif" font-size="14.00" style="">RSwitch2</text>
+</a>
+</g>
+</g>
+<!-- N281&#45;&gt;N283 -->
+<g id="edge27" class="edge" data-name="N281-&gt;N283">
+
+<path fill="none" stroke="black" d="M313.25,-71.7C313.25,-64.41 313.25,-55.73 313.25,-47.54" style=""/>
+<polygon fill="black" stroke="black" points="316.75,-47.62 313.25,-37.62 309.75,-47.62 316.75,-47.62" style=""/>
+</g>
+</g>
+</svg>

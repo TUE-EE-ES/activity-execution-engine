@@ -1,0 +1,15 @@
+import "xcps.activity"
+
+
+activities "Startup phase" {
+    Initialize
+}
+
+activities "Produce Products" repeat i: [1..5] {
+    ProduceProduct (productId: i)
+}
+
+
+activities "Shutdown phase" {
+	Initialize
+}

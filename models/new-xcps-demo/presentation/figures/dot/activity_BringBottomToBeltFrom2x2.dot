@@ -1,0 +1,31 @@
+digraph BringBottomToBeltFrom2x2 {
+    N167 [label="CArm" tooltip="claim Arm1" shape=box style=filled fillcolor=deepskyblue];
+    N168 [label="CBelt1" tooltip="claim Belt1" shape=box style=filled fillcolor=deepskyblue];
+    N169 [label="Above2x2_1" tooltip="move Arm1.XYZ to Above_Storage2x2 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N174 [label="Belt1Disable" tooltip="Belt1.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N171 [label="At2x2" tooltip="move Arm1.XYZ to At_Storage2x2 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N172 [label="Clamp" tooltip="Arm1.Clamp.grab" shape=ellipse style=filled fillcolor=gold];
+    N170 [label="Above2x2_2" tooltip="move Arm1.XYZ to Above_Storage2x2 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N175 [label="Before_Belt1" tooltip="move Arm1.XYZ to Before_Belt1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N176 [label="AtBelt1" tooltip="move Arm1.XYZ to At_Belt1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N173 [label="Unclamp" tooltip="Arm1.Clamp.ungrab" shape=ellipse style=filled fillcolor=gold];
+    N177 [label="Above_Belt1" tooltip="move Arm1.XYZ to Above_Belt1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N179 [label="RBelt1" tooltip="release Belt1" shape=box style=filled fillcolor=darkolivegreen1];
+    N178 [label="RArm" tooltip="release Arm1" shape=box style=filled fillcolor=darkolivegreen1];
+    N167 -> N169;
+    N168 -> N174;
+    N169 -> N171;
+    N174 -> N179;
+    N174 -> N178;
+    N174 -> N173;
+    N171 -> N172;
+    N172 -> N170;
+    N170 -> N175;
+    N175 -> N176;
+    N176 -> N179;
+    N176 -> N178;
+    N176 -> N173;
+    N173 -> N177;
+    N177 -> N179;
+    N177 -> N178;
+}

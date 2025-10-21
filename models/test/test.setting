@@ -1,0 +1,33 @@
+import "test.machine"
+
+PickPlace.vacuum {
+	Timings {
+		grab = 1
+		ungrab = 1
+		grabResult = 0.5
+	}
+}
+
+Turner.turner {
+	Timings {
+		flip_left = 2
+		flip_right = 2
+	}
+}
+
+
+Turner.gripper {
+	Timings {
+		grab = 1.5
+		ungrab = 1.5
+		grabResult = 2.0
+	}
+}
+
+
+Belt.motor{
+	Timings {
+		enable = 1.0
+		disable = 1.0
+	}
+}

@@ -1,0 +1,68 @@
+TU SECONDS
+O 0
+T
+R 0 100.0 true;name=Turner.gripper,type=Peripheral
+R 1 100.0 true;name=Turner.turner,type=Peripheral
+R 2 100.0 true;name=Belt.motor,type=Peripheral
+R 3 100.0 true;name=PickPlace.vacuum,type=Peripheral
+C 0 1.0 2.5 0 20.0 80.0;name=TurnerGrip: grab,description=Activity: ProcessProduct,type=Peripheral task,color=Turner,activity=ProcessProduct,phase=default,iteration=1
+C 1 1.0 1.0 0 0.0 20.0;name=claim Turner,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 2 1.0 4.5 0 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 3 4.5 4.5 0 0.0 20.0;name=release Turner,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 4 6.5 8.0 0 20.0 80.0;name=TurnerGrip: grab,description=Activity: ProcessProduct,type=Peripheral task,color=Turner,activity=ProcessProduct,phase=default,iteration=1
+C 5 6.5 6.5 0 0.0 20.0;name=claim Turner,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 6 6.5 10.0 0 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 7 10.0 10.0 0 0.0 20.0;name=release Turner,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 8 1.0 4.5 1 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 9 2.5 4.5 1 20.0 80.0;name=TurnerLeft: flip_left,description=Activity: ProcessProduct,type=Peripheral task,color=Turner,activity=ProcessProduct,phase=default,iteration=1
+C 10 6.5 10.0 1 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 11 8.0 10.0 1 20.0 80.0;name=TurnerLeft: flip_left,description=Activity: ProcessProduct,type=Peripheral task,color=Turner,activity=ProcessProduct,phase=default,iteration=1
+C 12 0 1.0 2 20.0 80.0;name=EnableBelt: enable,description=Activity: ProcessProduct,type=Peripheral task,color=Belt,activity=ProcessProduct,phase=default,iteration=1
+C 13 0 0 2 0.0 20.0;name=claim Belt,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 14 0 5.5 2 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 15 4.5 5.5 2 20.0 80.0;name=DisableBelt: disable,description=Activity: ProcessProduct,type=Peripheral task,color=Belt,activity=ProcessProduct,phase=default,iteration=1
+C 16 5.5 6.5 2 20.0 80.0;name=EnableBelt: enable,description=Activity: ProcessProduct,type=Peripheral task,color=Belt,activity=ProcessProduct,phase=default,iteration=1
+C 17 5.5 5.5 2 0.0 20.0;name=release Belt,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 18 5.5 5.5 2 0.0 20.0;name=claim Belt,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 19 5.5 11.0 2 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 20 10.0 11.0 2 20.0 80.0;name=DisableBelt: disable,description=Activity: ProcessProduct,type=Peripheral task,color=Belt,activity=ProcessProduct,phase=default,iteration=1
+C 21 11.0 11.0 2 0.0 20.0;name=release Belt,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 22 5.5 6.5 3 20.0 80.0;name=PPGrab: grab,description=Activity: ProcessProduct,type=Peripheral task,color=PickPlace,activity=ProcessProduct,phase=default,iteration=1
+C 23 5.5 5.5 3 0.0 20.0;name=claim PickPlace,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 24 5.5 8.0 3 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 25 6.5 7.0 3 20.0 80.0;name=GrabFeedback: grabResult,description=Activity: ProcessProduct,type=Peripheral task,color=PickPlace,activity=ProcessProduct,phase=default,iteration=1
+C 26 7.0 8.0 3 20.0 80.0;name=PPUngrab: ungrab,description=Activity: ProcessProduct,type=Peripheral task,color=PickPlace,activity=ProcessProduct,phase=default,iteration=1
+C 27 8.0 8.0 3 0.0 20.0;name=release PickPlace,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 28 11.0 12.0 3 20.0 80.0;name=PPGrab: grab,description=Activity: ProcessProduct,type=Peripheral task,color=PickPlace,activity=ProcessProduct,phase=default,iteration=1
+C 29 11.0 11.0 3 0.0 20.0;name=claim PickPlace,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 30 11.0 13.5 3 0.0 20.0;name=Claimed by ProcessProduct,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+C 31 12.0 12.5 3 20.0 80.0;name=GrabFeedback: grabResult,description=Activity: ProcessProduct,type=Peripheral task,color=PickPlace,activity=ProcessProduct,phase=default,iteration=1
+C 32 12.5 13.5 3 20.0 80.0;name=PPUngrab: ungrab,description=Activity: ProcessProduct,type=Peripheral task,color=PickPlace,activity=ProcessProduct,phase=default,iteration=1
+C 33 13.5 13.5 3 0.0 20.0;name=release PickPlace,description=Activity: ProcessProduct,type=Claim or release,color=Activity: ProcessProduct,activity=ProcessProduct,phase=default,iteration=1
+D 0 2 0 9;boundary=Between peripherals within 1 resource,color=black
+D 1 2 1 0;boundary=Within 1 peripheral,color=gray
+D 2 2 3 5;boundary=Within 1 peripheral,color=gray
+D 3 2 3 15;boundary=Between peripherals in different resources,color=gray
+D 4 2 4 11;boundary=Between peripherals within 1 resource,color=black
+D 5 2 5 4;boundary=Within 1 peripheral,color=gray
+D 6 2 7 20;boundary=Between peripherals in different resources,color=gray
+D 7 2 9 3;boundary=Between peripherals within 1 resource,color=gray
+D 8 2 11 7;boundary=Between peripherals within 1 resource,color=gray
+D 9 2 12 1;boundary=Between peripherals in different resources,color=gray
+D 10 2 13 12;boundary=Within 1 peripheral,color=gray
+D 11 2 15 17;boundary=Within 1 peripheral,color=gray
+D 12 2 16 5;boundary=Between peripherals in different resources,color=gray
+D 13 2 17 18;boundary=Within 1 peripheral,color=gray
+D 14 2 17 23;boundary=Between peripherals in different resources,color=gray
+D 15 2 18 16;boundary=Within 1 peripheral,color=gray
+D 16 2 20 21;boundary=Within 1 peripheral,color=gray
+D 17 2 21 29;boundary=Between peripherals in different resources,color=gray
+D 18 2 22 25;boundary=Within 1 peripheral,color=black
+D 19 2 23 22;boundary=Within 1 peripheral,color=gray
+D 20 2 25 26;boundary=Within 1 peripheral,color=black
+D 21 2 26 27;boundary=Within 1 peripheral,color=gray
+D 22 2 27 29;boundary=Within 1 peripheral,color=gray
+D 23 2 28 31;boundary=Within 1 peripheral,color=black
+D 24 2 29 28;boundary=Within 1 peripheral,color=gray
+D 25 2 31 32;boundary=Within 1 peripheral,color=black
+D 26 2 32 33;boundary=Within 1 peripheral,color=gray

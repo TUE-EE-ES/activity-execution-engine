@@ -1,0 +1,83 @@
+import "xcps.activity"
+
+
+activities {
+	TTInit
+	
+	TTInputTopInvertedFrom1x1
+	TTTopGoToStopper5
+	TTTopGoToStopper2
+	TTTurnerTurnTop
+	TTGoFromTurnerToStopper3
+	TTBottomGofromSt3ToTable2
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	
+	TTInputBottomFrom1x2
+	TTTopGoToStopper5
+	TTTopGoToStopper2
+	TTGoFromTurnerToStopper3
+	TTBottomGofromSt3ToTable2
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	
+	TTInputTopInvertedFrom2x1
+	TTTopGoToStopper5
+	TTTopGoToStopper2
+	TTTurnerTurnTop
+	TTGoFromTurnerToStopper3
+	TTBottomGofromSt3ToTable2
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	
+	TTInputBottomFrom2x2
+	TTTopGoToStopper5
+	TTTopGoToStopper2
+	TTGoFromTurnerToStopper3
+	TTBottomGofromSt3ToTable2
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	
+	TTInputTopInvertedFrom3x1
+	TTTopGoToStopper5
+	TTTopGoToStopper2
+	TTTurnerTurnTop
+	TTGoFromTurnerToStopper3
+	TTBottomGofromSt3ToTable2
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	TTAlignTable2WithPickPlace
+	TTAlignTable2WithBelt
+	
+	TTInputBottomFrom3x2
+	TTTopGoToStopper5
+	TTTopGoToStopper2
+	TTGoFromTurnerToStopper3
+	TTBottomGofromSt3ToTable2
+}

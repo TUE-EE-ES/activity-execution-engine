@@ -1,0 +1,31 @@
+digraph BringInvertedTopToBeltFrom3x1 {
+    N138 [label="CBelt1" tooltip="claim Belt1" shape=box style=filled fillcolor=deepskyblue];
+    N137 [label="CArm" tooltip="claim Arm1" shape=box style=filled fillcolor=deepskyblue];
+    N144 [label="Belt1Disable" tooltip="Belt1.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N139 [label="Above3x1_1" tooltip="move Arm1.XYZ to Above_Storage3x1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N141 [label="At3x1" tooltip="move Arm1.XYZ to At_Storage3x1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N142 [label="Clamp" tooltip="Arm1.Clamp.grab" shape=ellipse style=filled fillcolor=gold];
+    N140 [label="Above3x1_2" tooltip="move Arm1.XYZ to Above_Storage3x1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N145 [label="Before_Belt1" tooltip="move Arm1.XYZ to Before_Belt1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N146 [label="AtBelt1" tooltip="move Arm1.XYZ to At_Belt1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N143 [label="Unclamp" tooltip="Arm1.Clamp.ungrab" shape=ellipse style=filled fillcolor=gold];
+    N147 [label="Above_Belt1" tooltip="move Arm1.XYZ to Above_Belt1 with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N149 [label="RBelt1" tooltip="release Belt1" shape=box style=filled fillcolor=darkolivegreen1];
+    N148 [label="RArm" tooltip="release Arm1" shape=box style=filled fillcolor=darkolivegreen1];
+    N138 -> N144;
+    N137 -> N139;
+    N144 -> N149;
+    N144 -> N143;
+    N144 -> N148;
+    N139 -> N141;
+    N141 -> N142;
+    N142 -> N140;
+    N140 -> N145;
+    N145 -> N146;
+    N146 -> N149;
+    N146 -> N143;
+    N146 -> N148;
+    N143 -> N147;
+    N147 -> N149;
+    N147 -> N148;
+}

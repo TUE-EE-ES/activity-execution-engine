@@ -1,0 +1,12 @@
+import "xcps.activity"
+
+
+activities "Demo" {
+	Initialize
+	ProduceProduct1
+	ProduceProduct2
+	ProduceProduct3
+	ProduceProduct4
+	ProduceProduct5
+	Initialize
+}

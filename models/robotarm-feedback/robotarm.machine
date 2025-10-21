@@ -1,0 +1,41 @@
+Machine robotarm
+
+PeripheralType RobotBase {
+	Actions {
+		moveToPos1
+		moveToPos2
+	}
+}
+
+PeripheralType Joint1 {
+	Actions {
+		extend
+		retract
+	}
+}
+PeripheralType Joint2 {
+	Actions {
+		extend
+		retract
+	}
+}
+PeripheralType Gripper {
+	Actions {
+		open
+		close
+		grabResult Feedback {
+			Outcomes {
+				SUCC
+				FAIL
+			}
+		}
+	}
+}
+
+
+Resource RobotArm {
+	robotBase : RobotBase
+	joint1: Joint1
+	joint2: Joint2
+	gripper: Gripper
+}

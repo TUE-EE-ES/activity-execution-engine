@@ -1,0 +1,46 @@
+io-automaton {
+s1 i -,TTInit -> s2
+s2 -,TTInputBottomFrom1x2 -> s3
+s3 -Arm1.Clamp.grab:SUCC, TMove2x2To1x2 -> s4
+s3 -Arm1.Clamp.grab:FAIL, TMove2x2To1x2-> s31
+
+s31 -Arm2.Clamp.grab:SUCC,TMove3x2To2x2 -> s32
+s31 -Arm2.Clamp.grab:FAIL,TMove3x2To2x2 -> s32
+s32 -Arm2.Clamp.grab:SUCC, -> s2
+s32 -Arm2.Clamp.grab:FAIL, -> s2
+
+s4 -Arm2.Clamp.grab:SUCC,TMove3x2To2x2 -> s41
+s4 -Arm2.Clamp.grab:FAIL,TMove3x2To2x2 -> s41
+s41 -Arm2.Clamp.grab:SUCC, -> s5
+s41 -Arm2.Clamp.grab:FAIL, -> s5
+
+s5 -,TTTopGoToStopper2 -> s6
+s6 -,TTTurnerTurn -> s7
+s7 -,TTGoFromTurnerToStopper3 -> s8
+
+s8 -, -> s9
+s9 -,TTGoFromStopper3ToStopper4 -> s10
+s10 -, TTPickPlacePick -> s11
+s11 -PickPlace.vacuum.grab:SUCC, -> s12
+s11 -PickPlace.vacuum.grab:FAIL, -> s9
+
+s12 -, TTInputBottomFrom1x2 -> s13
+s13 -Arm1.Clamp.grab:SUCC, TMove2x2To1x2 -> s16
+s13 -Arm1.Clamp.grab:FAIL, TMove2x2To1x2-> s14
+
+s14 -Arm2.Clamp.grab:SUCC,TMove3x2To2x2 -> s15
+s14 -Arm2.Clamp.grab:FAIL,TMove3x2To2x2 -> s15
+s15 -Arm2.Clamp.grab:SUCC, -> s12
+s15 -Arm2.Clamp.grab:FAIL, -> s12
+
+s16 -Arm2.Clamp.grab:SUCC,TMove3x2To2x2 -> s161
+s16 -Arm2.Clamp.grab:FAIL,TMove3x2To2x2 -> s161
+s161 -Arm2.Clamp.grab:SUCC, -> s17
+s161 -Arm2.Clamp.grab:FAIL, -> s17
+
+s17 -, TTTopGoToStopper2 -> s18
+s18 -, TTGoFromTurnerToStopper3 -> s19
+s19 -, TTGoFromStopper3ToStopper4 -> s20
+s20 -, TTPickPlaceUnPick -> s21 f
+
+}

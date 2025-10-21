@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/
+.vscode/
+/x64
+/x64/Debug
+/ActivityExecutionEngine/Debug
+/ActivityExecutionEngine/x64/Debug
+LSAT-Analysis-Helper-for-Minmax/x64/
+build/
+.$*
+

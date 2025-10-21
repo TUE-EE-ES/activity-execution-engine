@@ -1,0 +1,35 @@
+digraph BringPieceFromStopper3ToIndexTable2 {
+    N238 [label="CSwitch2" tooltip="claim Switch2" shape=box style=filled fillcolor=deepskyblue];
+    N239 [label="CTable2" tooltip="claim IndexingTable2" shape=box style=filled fillcolor=deepskyblue];
+    N240 [label="CBelt2" tooltip="claim Belt2" shape=box style=filled fillcolor=deepskyblue];
+    N243 [label="Belt2Enable" tooltip="Belt2.motor.enable" shape=ellipse style=filled fillcolor=gold];
+    N245 [label="Belt2Move" tooltip="Belt2.area.traverseShort" shape=ellipse style=filled fillcolor=gold];
+    N244 [label="Belt2Disable" tooltip="Belt2.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N241 [label="Switch2Enable" tooltip="Switch2.switch.enable" shape=ellipse style=filled fillcolor=gold];
+    N248 [label="RBelt2" tooltip="release Belt2" shape=box style=filled fillcolor=darkolivegreen1];
+    N246 [label="RTable2" tooltip="release IndexingTable2" shape=box style=filled fillcolor=darkolivegreen1];
+    N242 [label="Switch2Disable" tooltip="Switch2.switch.disable" shape=ellipse style=filled fillcolor=gold];
+    N247 [label="RSwitch2" tooltip="release Switch2" shape=box style=filled fillcolor=darkolivegreen1];
+    N238 -> N241;
+    N238 -> N243;
+    N238 -> N248;
+    N238 -> N246;
+    N238 -> N242;
+    N239 -> N241;
+    N239 -> N243;
+    N239 -> N248;
+    N239 -> N246;
+    N239 -> N242;
+    N240 -> N241;
+    N240 -> N243;
+    N240 -> N248;
+    N240 -> N246;
+    N240 -> N242;
+    N243 -> N245;
+    N245 -> N244;
+    N244 -> N241;
+    N241 -> N248;
+    N241 -> N246;
+    N241 -> N242;
+    N242 -> N247;
+}

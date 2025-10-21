@@ -1,0 +1,21 @@
+[Info] Activity Execution Engine
+[Info] Authors: Alireza Mohammadkhani, Joan Marce i Igual, Marc Geilen, Contact: m.c.w.geilen@tue.nl
+[Info] Loading machine file
+[Info] Loading settings
+[Info] Loading activities
+[Info] Starting Execution
+[Info] Dispatching activity: Initialize
+
+[Info] Dispatching activity: ProduceProduct1
+
+[Info] Dispatching activity: ProduceProduct2
+
+[Info] Dispatching activity: ProduceProduct3
+
+[Info] Dispatching activity: ProduceProduct4
+
+[Info] Dispatching activity: ProduceProduct5
+
+[Info] Dispatching activity: Initialize
+
+[Info] End of Execution

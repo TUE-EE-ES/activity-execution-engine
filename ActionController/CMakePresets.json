@@ -1,0 +1,413 @@
+{
+    "version": 3,
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 21,
+        "patch": 0
+    },
+    "configurePresets": [
+        {
+            "name": "default",
+            "displayName": "Default",
+            "description": "Default config, uses system default compiler",
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "generator": "Ninja Multi-Config",
+            "cacheVariables": {
+                "CMAKE_EXPORT_COMPILE_COMMANDS": true,
+                "CODE_COVERAGE": false,
+                "CMAKE_BUILD_TYPE": "Release",
+                "BUILD_TOOLS": false,
+                "WITH_OPENTELEMETRY": false
+            },
+            "environment": {
+                "NINJA_STATUS": "[%f/%t %p :: %e] "
+            }
+        },
+        {
+            "name": "default-debug",
+            "displayName": "Default Debug",
+            "description": "Default config, uses system default compiler, debug configuration",
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "generator": "Ninja Multi-Config",
+            "cacheVariables": {
+                "CMAKE_EXPORT_COMPILE_COMMANDS": true,
+                "CODE_COVERAGE": false,
+                "CMAKE_BUILD_TYPE": "Debug",
+                "BUILD_TOOLS": false,
+                "WITH_OPENTELEMETRY": false
+            },
+            "environment": {
+                "NINJA_STATUS": "[%f/%t %p :: %e] "
+            }
+        },
+        {
+            "name": "coverage",
+            "displayName": "Code coverage",
+            "description": "Add code coverage",
+            "inherits": "default",
+            "generator": "Ninja",
+            "cacheVariables": {
+                "CMAKE_EXPORT_COMPILE_COMMANDS": true,
+                "CODE_COVERAGE": true,
+                "CMAKE_BUILD_TYPE": "Debug",
+                "BUILD_TOOLS": true,
+                "WITH_OPENTELEMETRY": false
+            }
+        },
+        {
+            "name": "MSVC",
+            "displayName": "MSVC",
+            "description": "Use the Visual Studio compiler",
+            "inherits": "default",
+            "cacheVariables": {
+                "CMAKE_CXX_COMPILER": "cl",
+                "CMAKE_C_COMPILER": "cl"
+            },
+            "architecture": {
+                "value": "x64",
+                "strategy": "external"
+            },
+            "toolset": {
+                "value": "host=x64",
+                "strategy": "external"
+            }
+        },
+        {
+            "name": "clang",
+            "displayName": "Clang",
+            "description": "Use the clang compiler",
+            "inherits": "default",
+            "cacheVariables": {
+                "CMAKE_CXX_COMPILER": "clang++",
+                "CMAKE_C_COMPILER": "clang"
+            }
+        },
+        {
+            "name": "vs2022-x64",
+            "displayName": "Generator Visual Studio 2022 x64",
+            "description": "Use Visual Studio 2022 generator for x64 architecture",
+            "generator": "Visual Studio 17 2022",
+            "cacheVariables": {
+                "CMAKE_EXPORT_COMPILE_COMMANDS": "YES",
+                "BUILD_TOOLS": true,
+                "WITH_OPENTELEMETRY": true
+            }
+        },
+        {
+            "name": "GCC",
+            "displayName": "GCC",
+            "description": "Use the GCC compiler",
+            "inherits": "default",
+            "cacheVariables": {
+                "CMAKE_CXX_COMPILER": "g++",
+                "CMAKE_C_COMPILER": "gcc"
+            }
+        },
+        {
+            "name": "tools",
+            "displayName": "tools",
+            "description": "Compile with the ACLogger app",
+            "inherits": "default",
+            "cacheVariables": {
+                "BUILD_TOOLS": "ON"
+            }
+        },
+        {
+            "name": "tools debug",
+            "displayName": "tools debug",
+            "description": "Compile with the ACLogger app debug config",
+            "inherits": "default-debug",
+            "cacheVariables": {
+                "BUILD_TOOLS": "ON"
+            }
+        },
+        {
+            "name": "opentelemetry",
+            "displayName": "opentelemetry",
+            "description": "Compile with opentelemetry logging",
+            "inherits": "default",
+            "cacheVariables": {
+                "WITH_OPENTELEMETRY": "ON"
+            }
+        },
+        {
+            "name": "tools and opentelemetry",
+            "displayName": "tools+opentelemetry",
+            "description": "Compile with opentelemetry logging and tools",
+            "inherits": "tools",
+            "cacheVariables": {
+                "WITH_OPENTELEMETRY": "ON"
+            }
+        },
+        {
+            "name": "tools and opentelemetry debug",
+            "displayName": "tools+opentelemetry debug",
+            "description": "Compile with opentelemetry logging and tools",
+            "inherits": "tools debug",
+            "cacheVariables": {
+                "WITH_OPENTELEMETRY": "ON"
+            }
+        },
+        {
+            "name": "tools-MSVC",
+            "displayName": "tools (MSVC)",
+            "description": "Compile with ACLogger app using MSVC",
+            "inherits": [
+                "tools",
+                "MSVC"
+            ]
+        },
+        {
+            "name": "tools-clang",
+            "displayName": "tools (clang)",
+            "description": "Compile with ACLogger app using clang",
+            "inherits": [
+                "tools",
+                "clang"
+            ]
+        },
+        {
+            "name": "tools-GCC",
+            "displayName": "tools (GCC)",
+            "description": "Compile with ACLogger app using GCC",
+            "inherits": [
+                "tools",
+                "GCC"
+            ]
+        },
+        {
+            "name": "tools-with-opentelemetry-clang",
+            "description": "tools with opentelemetry (clang)",
+            "displayName": "tools+opentelemetry (clang)",
+            "inherits": [
+                "opentelemetry", "tools-clang"
+            ],
+            "cacheVariables": {
+                "BUILD_TOOLS": "ON",
+                "WITH_OPENTELEMETRY": "ON"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "debug",
+            "displayName": "Debug",
+            "description": "Build with debug information",
+            "configurePreset": "default",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "release",
+            "displayName": "Release",
+            "description": "Optimized build without debug information",
+            "configurePreset": "default",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "RelWithDebInfo",
+            "displayName": "RelWithDebInfo",
+            "description": "Optimized build with debug information",
+            "configurePreset": "default",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "MSVC-debug",
+            "displayName": "Debug",
+            "description": "Build with debug information",
+            "configurePreset": "MSVC",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "MSVC-release",
+            "displayName": "Release",
+            "description": "Optimized build without debug information",
+            "configurePreset": "MSVC",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "MSVC-RelWithDebInfo",
+            "displayName": "RelWithDebInfo",
+            "description": "Optimized build with debug information",
+            "configurePreset": "MSVC",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "clang-debug",
+            "displayName": "Debug",
+            "description": "Build with debug information",
+            "configurePreset": "clang",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "clang-release",
+            "displayName": "Release",
+            "description": "Optimized build without debug information",
+            "configurePreset": "clang",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "clang-RelWithDebInfo",
+            "displayName": "RelWithDebInfo",
+            "description": "Optimized build with debug information",
+            "configurePreset": "clang",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "GCC-debug",
+            "displayName": "Debug",
+            "description": "Build with debug information",
+            "configurePreset": "GCC",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "GCC-release",
+            "displayName": "Release",
+            "description": "Optimized build without debug information",
+            "configurePreset": "GCC",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "GCC-RelWithDebInfo",
+            "displayName": "RelWithDebInfo",
+            "description": "Optimized build with debug information",
+            "configurePreset": "GCC",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "build-coverage",
+            "displayName": "Coverage",
+            "description": "Build with code coverage",
+            "configurePreset": "coverage",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true,
+            "targets": [
+                "app",
+                "fms-test_coverage"
+            ]
+        },
+        {
+            "name": "tools-debug",
+            "displayName": "Debug (Tools)",
+            "description": "Build with debug information and tools",
+            "configurePreset": "tools",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-release",
+            "displayName": "Release (Tools)",
+            "description": "Optimized build with tools",
+            "configurePreset": "tools",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-RelWithDebInfo",
+            "displayName": "RelWithDebInfo (Tools)",
+            "description": "Optimized build with debug information and tools",
+            "configurePreset": "tools",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-MSVC-debug",
+            "displayName": "Debug (MSVC: Tools)",
+            "description": "Build with debug information and tools using MSVC",
+            "configurePreset": "tools-MSVC",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-MSVC-release",
+            "displayName": "Release (MSVC: Tools)",
+            "description": "Optimized build with tools using MSVC",
+            "configurePreset": "tools-MSVC",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-MSVC-RelWithDebInfo",
+            "displayName": "RelWithDebInfo (MSVC: Tools)",
+            "description": "Optimized build with debug information and tools using MSVC",
+            "configurePreset": "tools-MSVC",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-clang-debug",
+            "displayName": "Debug (Clang: Tools)",
+            "description": "Build with debug information and tools using clang",
+            "configurePreset": "tools-clang",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-clang-release",
+            "displayName": "Release (Clang: Tools)",
+            "description": "Optimized build with tools using clang",
+            "configurePreset": "tools-clang",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-clang-RelWithDebInfo",
+            "displayName": "RelWithDebInfo (Clang: Tools)",
+            "description": "Optimized build with debug information and tools using clang",
+            "configurePreset": "tools-clang",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-GCC-debug",
+            "displayName": "Debug (GCC: Tools)",
+            "description": "Build with debug information and tools using GCC",
+            "configurePreset": "tools-GCC",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-GCC-release",
+            "displayName": "Release (GCC: Tools)",
+            "description": "Optimized build with tools using GCC",
+            "configurePreset": "tools-GCC",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-GCC-RelWithDebInfo",
+            "displayName": "RelWithDebInfo (GCC: Tools)",
+            "description": "Optimized build with debug information and tools using GCC",
+            "configurePreset": "tools-GCC",
+            "configuration": "RelWithDebInfo",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-opentelemetry-debug",
+            "displayName": "Debug (Tools, OpenTelemetry)",
+            "description": "Debug build with opentelemetry and tools",
+            "configurePreset": "tools and opentelemetry debug",
+            "configuration": "Debug",
+            "inheritConfigureEnvironment": true
+        },
+        {
+            "name": "tools-opentelemetry-release",
+            "displayName": "Release (Tools, OpenTelemetry)",
+            "description": "Release build with opentelemetry, and tools",
+            "configurePreset": "tools and opentelemetry",
+            "configuration": "Release",
+            "inheritConfigureEnvironment": true
+        }
+    ]
+}

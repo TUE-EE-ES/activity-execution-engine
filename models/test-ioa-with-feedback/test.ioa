@@ -1,0 +1,9 @@
+io-automaton {
+
+s0 i -,ProcessProduct -> s1
+s1 - PickPlace.vacuum.grabResult:FAIL,- -> s0
+s1 - PickPlace.vacuum.grabResult:SUCC,- -> s2
+s2 -,ProcessProduct -> s3
+s3 - PickPlace.vacuum.grabResult:FAIL,- -> s2
+s3 - PickPlace.vacuum.grabResult:SUCC,- -> s4 f
+}

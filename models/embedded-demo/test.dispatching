@@ -1,0 +1,13 @@
+import "test.activity"
+
+
+activities {
+	LedSequenceRed
+	LedSequenceGreen
+	LedSequenceRed
+	LedSequenceGreen
+	LedSequenceRed
+	LedSequenceGreen
+	LedSequenceRed
+	LedSequenceGreen
+}

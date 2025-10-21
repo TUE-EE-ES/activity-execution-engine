@@ -1,0 +1,36 @@
+digraph BringPieceFromStartBelt1ToStopper2 {
+    N258 [label="CBelt1" tooltip="claim Belt1" shape=box style=filled fillcolor=deepskyblue];
+    N264 [label="CBelt2" tooltip="claim Belt2" shape=box style=filled fillcolor=deepskyblue];
+    N259 [label="Stop5Enable" tooltip="Belt1.stopper5.enable" shape=ellipse style=filled fillcolor=gold];
+    N266 [label="Stop2Enable" tooltip="Belt2.stopper2.enable" shape=ellipse style=filled fillcolor=gold];
+    N260 [label="Belt1Enable" tooltip="Belt1.motor.enable" shape=ellipse style=filled fillcolor=gold];
+    N261 [label="Belt1Move" tooltip="Belt1.movebeltlong.traverse" shape=ellipse style=filled fillcolor=gold];
+    N262 [label="Belt1Disable" tooltip="Belt1.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N267 [label="Stop5Disable" tooltip="Belt1.stopper5.disable" shape=ellipse style=filled fillcolor=gold];
+    N268 [label="Belt1Enable" tooltip="Belt1.motor.enable" shape=ellipse style=filled fillcolor=gold];
+    N269 [label="Belt2Enable" tooltip="Belt2.motor.enable" shape=ellipse style=filled fillcolor=gold];
+    N270 [label="Belt1Move" tooltip="Belt1.movebeltshort.traverse" shape=ellipse style=filled fillcolor=gold];
+    N271 [label="Belt2Move" tooltip="Belt2.area.traverseMiddle" shape=ellipse style=filled fillcolor=gold];
+    N272 [label="Belt1Disable" tooltip="Belt1.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N273 [label="Belt2Disable" tooltip="Belt2.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N274 [label="RBelt1" tooltip="release Belt1" shape=box style=filled fillcolor=darkolivegreen1];
+    N275 [label="Stop2Disable" tooltip="Belt2.stopper2.disable" shape=ellipse style=filled fillcolor=gold];
+    N276 [label="RBelt2" tooltip="release Belt2" shape=box style=filled fillcolor=darkolivegreen1];
+    N258 -> N259;
+    N264 -> N266;
+    N259 -> N260;
+    N266 -> N267;
+    N266 -> N268;
+    N260 -> N261;
+    N261 -> N262;
+    N262 -> N267;
+    N262 -> N268;
+    N267 -> N269;
+    N268 -> N270;
+    N269 -> N271;
+    N270 -> N272;
+    N271 -> N273;
+    N272 -> N274;
+    N273 -> N275;
+    N275 -> N276;
+}

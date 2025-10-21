@@ -1,0 +1,11 @@
+import "test.activity"
+
+
+activities {
+	PickUpAtPosition1
+	DropAtPosition2
+	PickUpAtPosition1
+	DropAtPosition2
+	PickUpAtPosition1
+	DropAtPosition2
+}

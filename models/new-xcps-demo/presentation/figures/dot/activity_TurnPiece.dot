@@ -1,0 +1,25 @@
+digraph TurnPiece {
+    N217 [label="CTurner" tooltip="claim Turner" shape=box style=filled fillcolor=deepskyblue];
+    N218 [label="CBelt2" tooltip="claim Belt2" shape=box style=filled fillcolor=deepskyblue];
+    N223 [label="Down_1" tooltip="move Turner.zMotor to At_Belt with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N225 [label="Grab" tooltip="Turner.gripper.grab" shape=ellipse style=filled fillcolor=gold];
+    N221 [label="Up_1" tooltip="move Turner.zMotor to Above_Belt with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N219 [label="Left" tooltip="Turner.turner.flip_left" shape=ellipse style=filled fillcolor=gold];
+    N224 [label="Down_2" tooltip="move Turner.zMotor to At_Belt with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N226 [label="Release" tooltip="Turner.gripper.ungrab" shape=ellipse style=filled fillcolor=gold];
+    N222 [label="Up_2" tooltip="move Turner.zMotor to Above_Belt with speed profile normal" shape=ellipse style=filled fillcolor=gold];
+    N220 [label="Right" tooltip="Turner.turner.flip_right" shape=ellipse style=filled fillcolor=gold];
+    N228 [label="RBelt2" tooltip="release Belt2" shape=box style=filled fillcolor=darkolivegreen1];
+    N227 [label="RTurner" tooltip="release Turner" shape=box style=filled fillcolor=darkolivegreen1];
+    N217 -> N223;
+    N218 -> N223;
+    N223 -> N225;
+    N225 -> N221;
+    N221 -> N219;
+    N219 -> N224;
+    N224 -> N226;
+    N226 -> N222;
+    N222 -> N220;
+    N222 -> N228;
+    N220 -> N227;
+}

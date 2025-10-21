@@ -1,0 +1,42 @@
+Machine test
+
+PeripheralType gripper {
+	Actions {
+		grab
+		ungrab
+		grabResult
+	}
+}
+
+PeripheralType turner {
+	Actions {
+		flip_left
+		flip_right
+	}
+}
+
+PeripheralType motor {
+	Actions {
+		enable
+		disable
+	}
+}
+
+
+Resource Turner {
+	turner : turner
+	gripper : gripper
+}
+
+
+Resource Belt {
+	motor : motor
+}
+
+
+Resource PickPlace
+{
+	vacuum : gripper
+}
+
+

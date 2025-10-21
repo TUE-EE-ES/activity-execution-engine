@@ -1,0 +1,562 @@
+Machine xCPS
+PeripheralType XYZMotor {
+  SetPoints {
+    X [m]
+    Y [m]
+    Z [m]
+  }
+  Axes {
+    X [m] moves X
+    Y [m] moves Y
+    Z [m] moves Z
+  }
+}
+
+PeripheralType YZMotor {
+  SetPoints {
+    Y [m]
+    Z [m]
+  }
+  Axes { 
+    Y [m] moves Y
+    Z [m] moves Z
+  }
+}
+PeripheralType ZMotor {
+  SetPoints {
+    Z [m]
+  }
+  Axes { 
+    Z [m] moves Z
+  }
+}
+
+ 
+
+PeripheralType gripper {
+	Actions {
+		grab
+		ungrab
+	}
+}
+
+PeripheralType turner {
+	Actions {
+		flip_left
+		flip_right
+	}
+}
+
+PeripheralType separator {
+	Actions {
+		separate
+		retract
+	}
+}
+
+PeripheralType sensor {
+	Actions {
+		s_await
+		pass
+	}
+}
+
+PeripheralType stopper {
+	Actions {
+		enable
+		disable 
+	}
+}
+PeripheralType switch {
+	Actions {
+		enable
+		disable 
+	}
+}
+PeripheralType direction {
+	Actions {
+		forward
+		backward
+	}
+}
+PeripheralType tableAligner {
+	Actions {
+		alignWithBelt
+		alignWithOther 
+	}
+}
+
+PeripheralType motor {
+	Actions {
+		enable
+		disable
+	}
+}
+
+PeripheralType beltArea {
+	Actions {
+		traverse
+	}
+}
+ 
+Resource Sensor1 {
+	sensor : sensor
+} 
+Resource Sensor2 {
+	sensor : sensor
+} 
+Resource Sensor3 {
+	sensor : sensor
+} 
+Resource Sensor4 {
+	sensor : sensor
+} 
+Resource Sensor5 {
+	sensor : sensor
+}  
+Resource Sensor8 {
+	sensor : sensor
+}
+Resource Sensor9 {
+	sensor : sensor
+}
+Resource Sensor20 {
+	sensor : sensor
+} 
+Resource Sensor21 {
+	sensor : sensor
+} 
+
+Resource Stopper1 {
+	stopper : stopper
+}
+
+Resource Stopper2 {
+	stopper : stopper
+}
+
+Resource Stopper3 {
+	stopper : stopper
+}
+
+Resource Stopper4 {
+	stopper : stopper
+}
+
+Resource Stopper5 {
+	stopper : stopper
+}
+
+
+Resource Turner {
+	turner : turner 
+	gripper : gripper
+	zMotor : ZMotor
+	{
+		AxisPositions{  
+      Z (Above,At) 
+		}
+		SymbolicPositions{
+			Above_Belt(Z.Above )
+			At_Belt(Z.At)
+		}
+		Profiles (normal)
+		Paths{
+			Above_Belt <-> At_Belt profile normal 
+		}
+		
+	}
+}
+ 
+
+Resource Switch2 {
+	switch : switch	
+}
+
+Resource Switch3 {
+	switch : switch	
+}
+ 
+
+Resource Belt1 {
+	motor : motor
+} 
+Resource Belt2 {
+	motor : motor
+	beltArea :beltArea
+}
+
+Resource Belt3 {
+	motor : motor
+	beltArea :beltArea
+}
+
+Resource Belt4 {
+	motor : motor
+	beltArea :beltArea
+}
+Resource Belt5 {
+	motor : motor
+	beltArea :beltArea
+}
+Resource Belt6 {
+	motor : motor
+	beltArea :beltArea
+}
+
+ 
+Resource Belt2_2 { 
+	beltArea :beltArea
+}
+Resource Belt2_3 { 
+	beltArea :beltArea
+}
+Resource Belt2_4 { 
+	beltArea :beltArea
+}
+Resource Belt2_5 { 
+	beltArea :beltArea
+}
+Resource Belt2_6 { 
+	beltArea :beltArea
+}  
+Resource Belt3_2 { 
+	beltArea :beltArea
+} 
+
+Resource IndexingTable2 {
+	motor : motor
+	aligner : tableAligner
+}
+
+Resource PickPlace 
+{
+	vacuum : gripper
+	yzMotor: YZMotor
+	{
+		AxisPositions{ 
+      Y (Belt,Table)
+      Z (Above,At) 
+		}
+		SymbolicPositions{
+			Above_Belt(Z.Above,Y.Belt )
+			At_Belt(Z.At,Y.Belt )
+			Above_Table(Z.Above,Y.Table )
+			At_Table(Z.At,Y.Table )
+		}
+		Profiles (normal)
+		Paths{
+			Above_Belt <-> At_Belt profile normal 
+			Above_Belt <-> Above_Table profile normal 
+			Above_Table <-> At_Table profile normal  
+			
+		}
+		
+	}
+}
+
+
+Resource Arm1 {
+  Clamp: gripper
+  XYZ: XYZMotor {
+    AxisPositions {
+      X (Home, Belt1, Stor1,Stor2,Stor3,Stor4,Stor5)
+      Y (Home, Belt1, Stor1,Stor2,Stor3,Stor4,Stor5)
+      Z (Home, AtBelt, Storage)
+    }
+    SymbolicPositions {
+		Home (X.Home,Y.Home,Z.Home)
+      At_Belt1 (X.Belt1, Y.Belt1,Z.AtBelt)
+      Before_Belt1 (X.Belt1, Y.Stor5,Z.AtBelt)
+      
+      Above_Storage1x1 (X.Stor1, Y.Stor1,Z.AtBelt)
+      At_Storage1x1 (X.Stor1, Y.Stor1,Z.Storage)
+      Above_Storage1x2 (X.Stor1, Y.Stor2,Z.AtBelt)
+      At_Storage1x2 (X.Stor1, Y.Stor2,Z.Storage)
+      Above_Storage1x3 (X.Stor1, Y.Stor3,Z.AtBelt)
+      At_Storage1x3 (X.Stor1, Y.Stor3,Z.Storage)
+      Above_Storage1x4 (X.Stor1, Y.Stor4,Z.AtBelt)
+      At_Storage1x4 (X.Stor1, Y.Stor4,Z.Storage)
+      Above_Storage1x5 (X.Stor1, Y.Stor5,Z.AtBelt)
+      At_Storage1x5 (X.Stor1, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage2x1 (X.Stor2, Y.Stor1,Z.AtBelt)
+      At_Storage2x1 (X.Stor2, Y.Stor1,Z.Storage)
+      Above_Storage2x2 (X.Stor2, Y.Stor2,Z.AtBelt)
+      At_Storage2x2 (X.Stor2, Y.Stor2,Z.Storage)
+      Above_Storage2x3 (X.Stor2, Y.Stor3,Z.AtBelt)
+      At_Storage2x3 (X.Stor2, Y.Stor3,Z.Storage)
+      Above_Storage2x4 (X.Stor2, Y.Stor4,Z.AtBelt)
+      At_Storage2x4 (X.Stor2, Y.Stor4,Z.Storage)
+      Above_Storage2x5 (X.Stor2, Y.Stor5,Z.AtBelt)
+      At_Storage2x5 (X.Stor2, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage3x1 (X.Stor3, Y.Stor1,Z.AtBelt)
+      At_Storage3x1 (X.Stor3, Y.Stor1,Z.Storage)
+      Above_Storage3x2 (X.Stor3, Y.Stor2,Z.AtBelt)
+      At_Storage3x2 (X.Stor3, Y.Stor2,Z.Storage)
+      Above_Storage3x3 (X.Stor3, Y.Stor3,Z.AtBelt)
+      At_Storage3x3 (X.Stor3, Y.Stor3,Z.Storage)
+      Above_Storage3x4 (X.Stor3, Y.Stor4,Z.AtBelt)
+      At_Storage3x4 (X.Stor3, Y.Stor4,Z.Storage)
+      Above_Storage3x5 (X.Stor3, Y.Stor5,Z.AtBelt)
+      At_Storage3x5 (X.Stor3, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage4x1 (X.Stor4, Y.Stor1,Z.AtBelt)
+      At_Storage4x1 (X.Stor4, Y.Stor1,Z.Storage)
+      Above_Storage4x2 (X.Stor4, Y.Stor2,Z.AtBelt)
+      At_Storage4x2 (X.Stor4, Y.Stor2,Z.Storage)
+      Above_Storage4x3 (X.Stor4, Y.Stor3,Z.AtBelt)
+      At_Storage4x3 (X.Stor4, Y.Stor3,Z.Storage)
+      Above_Storage4x4 (X.Stor4, Y.Stor4,Z.AtBelt)
+      At_Storage4x4 (X.Stor4, Y.Stor4,Z.Storage)
+      Above_Storage4x5 (X.Stor4, Y.Stor5,Z.AtBelt)
+      At_Storage4x5 (X.Stor4, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage5x1 (X.Stor5, Y.Stor1,Z.AtBelt)
+      At_Storage5x1 (X.Stor5, Y.Stor1,Z.Storage)
+      Above_Storage5x2 (X.Stor5, Y.Stor2,Z.AtBelt)
+      At_Storage5x2 (X.Stor5, Y.Stor2,Z.Storage)
+      Above_Storage5x3 (X.Stor5, Y.Stor3,Z.AtBelt)
+      At_Storage5x3 (X.Stor5, Y.Stor3,Z.Storage)
+      Above_Storage5x4 (X.Stor5, Y.Stor4,Z.AtBelt)
+      At_Storage5x4 (X.Stor5, Y.Stor4,Z.Storage)
+      Above_Storage5x5 (X.Stor5, Y.Stor5,Z.AtBelt)
+      At_Storage5x5 (X.Stor5, Y.Stor5,Z.Storage)
+      
+    }
+    Profiles (normal)
+     
+    Paths { 
+    FullMesh {
+        profile normal
+        Home 
+        At_Belt1
+        Before_Belt1
+        
+        Above_Storage1x1
+        Above_Storage1x2
+        Above_Storage1x3
+        Above_Storage1x4
+        Above_Storage1x5
+        
+        Above_Storage2x1
+        Above_Storage2x2
+        Above_Storage2x3
+        Above_Storage2x4
+        Above_Storage2x5
+        
+        Above_Storage3x1
+        Above_Storage3x2
+        Above_Storage3x3
+        Above_Storage3x4
+        Above_Storage3x5
+        
+        Above_Storage4x1
+        Above_Storage4x2
+        Above_Storage4x3
+        Above_Storage4x4
+        Above_Storage4x5
+        
+        Above_Storage5x1
+        Above_Storage5x2
+        Above_Storage5x3
+        Above_Storage5x4
+        Above_Storage5x5
+      } 
+       
+       
+      
+      Above_Storage1x1 <-> At_Storage1x1 profile normal 
+      Above_Storage1x2 <-> At_Storage1x2 profile normal 
+      Above_Storage1x3 <-> At_Storage1x3 profile normal 
+      Above_Storage1x4 <-> At_Storage1x4 profile normal 
+      Above_Storage1x5 <-> At_Storage1x5 profile normal 
+       
+      Above_Storage2x1 <-> At_Storage2x1 profile normal 
+      Above_Storage2x2 <-> At_Storage2x2 profile normal 
+      Above_Storage2x3 <-> At_Storage2x3 profile normal 
+      Above_Storage2x4 <-> At_Storage2x4 profile normal 
+      Above_Storage2x5 <-> At_Storage2x5 profile normal 
+       
+      Above_Storage3x1 <-> At_Storage3x1 profile normal 
+      Above_Storage3x2 <-> At_Storage3x2 profile normal 
+      Above_Storage3x3 <-> At_Storage3x3 profile normal 
+      Above_Storage3x4 <-> At_Storage3x4 profile normal 
+      Above_Storage3x5 <-> At_Storage3x5 profile normal 
+       
+      Above_Storage4x1 <-> At_Storage4x1 profile normal 
+      Above_Storage4x2 <-> At_Storage4x2 profile normal 
+      Above_Storage4x3 <-> At_Storage4x3 profile normal 
+      Above_Storage4x4 <-> At_Storage4x4 profile normal 
+      Above_Storage4x5 <-> At_Storage4x5 profile normal 
+       
+      Above_Storage5x1 <-> At_Storage5x1 profile normal 
+      Above_Storage5x2 <-> At_Storage5x2 profile normal 
+      Above_Storage5x3 <-> At_Storage5x3 profile normal 
+      Above_Storage5x4 <-> At_Storage5x4 profile normal 
+      Above_Storage5x5 <-> At_Storage5x5 profile normal 
+       
+     
+    }
+  }
+}
+
+
+Resource Arm2 {
+  Clamp: gripper
+  XYZ: XYZMotor {
+    AxisPositions {
+      X (Home, Belt5, Stor1,Stor2,Stor3,Stor4,Stor5)
+      Y (Home, Belt5, Stor1,Stor2,Stor3,Stor4,Stor5)
+      Z (Home, AtBelt, Storage)
+    }
+    SymbolicPositions {
+    	Home (X.Home,Y.Home,Z.Home) 
+      At_Belt5 (X.Belt5, Y.Belt5,Z.AtBelt)
+      Before_Belt5 (X.Belt5, Y.Stor5,Z.AtBelt)
+      
+      Above_Storage1x1 (X.Stor1, Y.Stor1,Z.AtBelt)
+      At_Storage1x1 (X.Stor1, Y.Stor1,Z.Storage)
+      Above_Storage1x2 (X.Stor1, Y.Stor2,Z.AtBelt)
+      At_Storage1x2 (X.Stor1, Y.Stor2,Z.Storage)
+      Above_Storage1x3 (X.Stor1, Y.Stor3,Z.AtBelt)
+      At_Storage1x3 (X.Stor1, Y.Stor3,Z.Storage)
+      Above_Storage1x4 (X.Stor1, Y.Stor4,Z.AtBelt)
+      At_Storage1x4 (X.Stor1, Y.Stor4,Z.Storage)
+      Above_Storage1x5 (X.Stor1, Y.Stor5,Z.AtBelt)
+      At_Storage1x5 (X.Stor1, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage2x1 (X.Stor2, Y.Stor1,Z.AtBelt)
+      At_Storage2x1 (X.Stor2, Y.Stor1,Z.Storage)
+      Above_Storage2x2 (X.Stor2, Y.Stor2,Z.AtBelt)
+      At_Storage2x2 (X.Stor2, Y.Stor2,Z.Storage)
+      Above_Storage2x3 (X.Stor2, Y.Stor3,Z.AtBelt)
+      At_Storage2x3 (X.Stor2, Y.Stor3,Z.Storage)
+      Above_Storage2x4 (X.Stor2, Y.Stor4,Z.AtBelt)
+      At_Storage2x4 (X.Stor2, Y.Stor4,Z.Storage)
+      Above_Storage2x5 (X.Stor2, Y.Stor5,Z.AtBelt)
+      At_Storage2x5 (X.Stor2, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage3x1 (X.Stor3, Y.Stor1,Z.AtBelt)
+      At_Storage3x1 (X.Stor3, Y.Stor1,Z.Storage)
+      Above_Storage3x2 (X.Stor3, Y.Stor2,Z.AtBelt)
+      At_Storage3x2 (X.Stor3, Y.Stor2,Z.Storage)
+      Above_Storage3x3 (X.Stor3, Y.Stor3,Z.AtBelt)
+      At_Storage3x3 (X.Stor3, Y.Stor3,Z.Storage)
+      Above_Storage3x4 (X.Stor3, Y.Stor4,Z.AtBelt)
+      At_Storage3x4 (X.Stor3, Y.Stor4,Z.Storage)
+      Above_Storage3x5 (X.Stor3, Y.Stor5,Z.AtBelt)
+      At_Storage3x5 (X.Stor3, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage4x1 (X.Stor4, Y.Stor1,Z.AtBelt)
+      At_Storage4x1 (X.Stor4, Y.Stor1,Z.Storage)
+      Above_Storage4x2 (X.Stor4, Y.Stor2,Z.AtBelt)
+      At_Storage4x2 (X.Stor4, Y.Stor2,Z.Storage)
+      Above_Storage4x3 (X.Stor4, Y.Stor3,Z.AtBelt)
+      At_Storage4x3 (X.Stor4, Y.Stor3,Z.Storage)
+      Above_Storage4x4 (X.Stor4, Y.Stor4,Z.AtBelt)
+      At_Storage4x4 (X.Stor4, Y.Stor4,Z.Storage)
+      Above_Storage4x5 (X.Stor4, Y.Stor5,Z.AtBelt)
+      At_Storage4x5 (X.Stor4, Y.Stor5,Z.Storage)
+      
+      
+      Above_Storage5x1 (X.Stor5, Y.Stor1,Z.AtBelt)
+      At_Storage5x1 (X.Stor5, Y.Stor1,Z.Storage)
+      Above_Storage5x2 (X.Stor5, Y.Stor2,Z.AtBelt)
+      At_Storage5x2 (X.Stor5, Y.Stor2,Z.Storage)
+      Above_Storage5x3 (X.Stor5, Y.Stor3,Z.AtBelt)
+      At_Storage5x3 (X.Stor5, Y.Stor3,Z.Storage)
+      Above_Storage5x4 (X.Stor5, Y.Stor4,Z.AtBelt)
+      At_Storage5x4 (X.Stor5, Y.Stor4,Z.Storage)
+      Above_Storage5x5 (X.Stor5, Y.Stor5,Z.AtBelt)
+      At_Storage5x5 (X.Stor5, Y.Stor5,Z.Storage)
+      
+    }
+    Profiles (normal)
+     
+    Paths { 
+    FullMesh {
+        profile normal
+        Home 
+        At_Belt5
+        Before_Belt5
+        
+        Above_Storage1x1
+        Above_Storage1x2
+        Above_Storage1x3
+        Above_Storage1x4
+        Above_Storage1x5
+        
+        Above_Storage2x1
+        Above_Storage2x2
+        Above_Storage2x3
+        Above_Storage2x4
+        Above_Storage2x5
+        
+        Above_Storage3x1
+        Above_Storage3x2
+        Above_Storage3x3
+        Above_Storage3x4
+        Above_Storage3x5
+        
+        Above_Storage4x1
+        Above_Storage4x2
+        Above_Storage4x3
+        Above_Storage4x4
+        Above_Storage4x5
+        
+        Above_Storage5x1
+        Above_Storage5x2
+        Above_Storage5x3
+        Above_Storage5x4
+        Above_Storage5x5
+      } 
+       
+       
+      
+      Above_Storage1x1 <-> At_Storage1x1 profile normal 
+      Above_Storage1x2 <-> At_Storage1x2 profile normal 
+      Above_Storage1x3 <-> At_Storage1x3 profile normal 
+      Above_Storage1x4 <-> At_Storage1x4 profile normal 
+      Above_Storage1x5 <-> At_Storage1x5 profile normal 
+       
+      Above_Storage2x1 <-> At_Storage2x1 profile normal 
+      Above_Storage2x2 <-> At_Storage2x2 profile normal 
+      Above_Storage2x3 <-> At_Storage2x3 profile normal 
+      Above_Storage2x4 <-> At_Storage2x4 profile normal 
+      Above_Storage2x5 <-> At_Storage2x5 profile normal 
+       
+      Above_Storage3x1 <-> At_Storage3x1 profile normal 
+      Above_Storage3x2 <-> At_Storage3x2 profile normal 
+      Above_Storage3x3 <-> At_Storage3x3 profile normal 
+      Above_Storage3x4 <-> At_Storage3x4 profile normal 
+      Above_Storage3x5 <-> At_Storage3x5 profile normal 
+       
+      Above_Storage4x1 <-> At_Storage4x1 profile normal 
+      Above_Storage4x2 <-> At_Storage4x2 profile normal 
+      Above_Storage4x3 <-> At_Storage4x3 profile normal 
+      Above_Storage4x4 <-> At_Storage4x4 profile normal 
+      Above_Storage4x5 <-> At_Storage4x5 profile normal 
+       
+      Above_Storage5x1 <-> At_Storage5x1 profile normal 
+      Above_Storage5x2 <-> At_Storage5x2 profile normal 
+      Above_Storage5x3 <-> At_Storage5x3 profile normal 
+      Above_Storage5x4 <-> At_Storage5x4 profile normal 
+      Above_Storage5x5 <-> At_Storage5x5 profile normal 
+       
+     
+    }
+  }
+}
+Resource IndexingTable1 {
+	motor : motor
+	aligner : tableAligner
+}  

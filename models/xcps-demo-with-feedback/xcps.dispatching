@@ -1,0 +1,8 @@
+import "xcps.activity"
+
+
+activities {
+	TTInit
+	TMove2x2To1x2
+	TMove3x2To2x2
+}

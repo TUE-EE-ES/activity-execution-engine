@@ -1,0 +1,27 @@
+Machine test
+
+PeripheralType LedLight {
+	Actions {
+		turnOnRed
+		turnOffRed
+		turnOnGreen
+		turnOffGreen
+	}
+}
+
+Resource Led1 {
+	ledLight : LedLight
+}
+
+Resource Led2 {
+	ledLight : LedLight
+}
+
+Resource Led3 {
+	ledLight : LedLight
+}
+
+Resource Led4 {
+	ledLight : LedLight
+}
+

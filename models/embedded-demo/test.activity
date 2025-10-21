@@ -1,0 +1,64 @@
+import "test.machine"
+
+
+activity LedSequenceGreen {
+
+	actions {
+		CLed1: claim Led1
+		CLed2: claim Led2
+		CLed3: claim Led3
+		CLed4: claim Led4
+
+		TurnLedOn1: Led1.ledLight.turnOnGreen
+		TurnLedOn2: Led2.ledLight.turnOnGreen
+		TurnLedOn3: Led3.ledLight.turnOnGreen
+		TurnLedOn4: Led4.ledLight.turnOnGreen
+		TurnLedOff1: Led1.ledLight.turnOffGreen
+		TurnLedOff2: Led2.ledLight.turnOffGreen
+		TurnLedOff3: Led3.ledLight.turnOffGreen
+		TurnLedOff4: Led4.ledLight.turnOffGreen
+
+		RLed1: release Led1
+		RLed2: release Led2
+		RLed3: release Led3
+		RLed4: release Led4
+	}
+	action flow {
+		CLed1 -> TurnLedOn1 -> TurnLedOff1 -> RLed1 -> |S2 -> TurnLedOn2 -> TurnLedOff2 -> RLed2 -> |S3 -> TurnLedOn3 -> TurnLedOff3 -> RLed3 -> |S4 -> TurnLedOn4 -> TurnLedOff4 -> RLed4
+                                              CLed2 -> |S2
+                                                                                           CLed3 -> |S3
+                                                                                                                                        CLed4 -> |S4
+	}
+}
+
+activity LedSequenceRed {
+
+	actions {
+		CLed1: claim Led1
+		CLed2: claim Led2
+		CLed3: claim Led3
+		CLed4: claim Led4
+
+		TurnLedOn1: Led1.ledLight.turnOnRed
+		TurnLedOn2: Led2.ledLight.turnOnRed
+		TurnLedOn3: Led3.ledLight.turnOnRed
+		TurnLedOn4: Led4.ledLight.turnOnRed
+		TurnLedOff1: Led1.ledLight.turnOffRed
+		TurnLedOff2: Led2.ledLight.turnOffRed
+		TurnLedOff3: Led3.ledLight.turnOffRed
+		TurnLedOff4: Led4.ledLight.turnOffRed
+
+		RLed1: release Led1
+		RLed2: release Led2
+		RLed3: release Led3
+		RLed4: release Led4
+	}
+	action flow {
+		CLed1 -> TurnLedOn1 -> TurnLedOff1 -> RLed1 -> |S2 -> TurnLedOn2 -> TurnLedOff2 -> RLed2 -> |S3 -> TurnLedOn3 -> TurnLedOff3 -> RLed3 -> |S4 -> TurnLedOn4 -> TurnLedOff4 -> RLed4
+                                              CLed2 -> |S2
+                                                                                           CLed3 -> |S3
+                                                                                                                                        CLed4 -> |S4
+	}
+}
+
+

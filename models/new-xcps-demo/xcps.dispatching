@@ -1,0 +1,45 @@
+import "xcps.activity"
+
+
+activities "Demo" {
+	Initialize
+	
+	// bring top piece 1 to the index table
+	BringTurnTop1ToPickPlace
+	BringBottom1ToIndexTable
+	PickPlaceWithRotations
+	
+	// Rotate the index table
+//	RotateIndexTable2BPBPBPB
+//
+//	// bring bottom piece 1 to the index table
+//	BringBottom1ToIndexTable
+//
+//	// Rotate the index table
+//	RotateIndexTable2PBPBPBPB
+//
+//	// bring top piece 2 to the index table
+//	BringTurnTop2ToIndexTable
+//
+//	// Rotate the index table
+//	RotateIndexTable2BPBPBPB
+//
+//	// bring bottom piece 2 to the index table
+//	BringBottom2ToIndexTable
+//
+//	// Rotate the index table
+//	RotateIndexTable2BPBPBPBPB
+//
+//	// bring top piece 3 to the index table
+//	BringTurnTop3ToIndexTable
+//
+//	// Rotate the index table
+//	RotateIndexTable2BPBPBPB
+//
+//	// bring bottom piece 3 to the index table
+//	BringBottom3ToIndexTable
+//
+	// Back to initial state
+	Initialize
+
+}

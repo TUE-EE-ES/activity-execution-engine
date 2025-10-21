@@ -1,0 +1,10 @@
+io-automaton {
+
+s0 i -,PickUpAtPosition1 -> s1
+s1 - RobotArm.gripper.grabResult:FAIL,- -> s0
+s1 - RobotArm.gripper.grabResult:SUCC,- -> s2
+s2 -,DropAtPosition2 -> s3
+s3 -,PickUpAtPosition1 -> s4
+s4 - RobotArm.gripper.grabResult:SUCC,- -> s2
+s4 - RobotArm.gripper.grabResult:FAIL,- -> s5 f
+}

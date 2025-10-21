@@ -1,0 +1,7 @@
+/x64
+/build
+/.cache
+/_deps
+/.vscode
+/.vs
+compile_commands.json

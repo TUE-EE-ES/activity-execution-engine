@@ -1,0 +1,66 @@
+import "robotarm.machine"
+
+
+activity PickUpAtPosition1 {
+
+	actions {
+		Cl: claim RobotArm
+
+		MB: RobotArm.robotBase.moveToPos1
+		J1: RobotArm.joint1.retract
+		J2: RobotArm.joint2.retract
+		GO: RobotArm.gripper.open
+		GC: RobotArm.gripper.close
+		Rl: release RobotArm
+	}
+	action flow {
+		Cl -> GO -> |S1 -> MB -> |S2 -> GC -> Rl
+                    |S1 -> J1 -> |S2
+                    |S1 -> J2 -> |S2
+	}
+}
+
+
+activity DropAtPosition2 {
+
+	actions {
+		Cl: claim RobotArm
+
+		MB: RobotArm.robotBase.moveToPos2
+		J1: RobotArm.joint1.extend
+		J2: RobotArm.joint2.extend
+		GO: RobotArm.gripper.open
+		Rl: release RobotArm
+	}
+	action flow {
+		Cl -> |S1 -> MB -> |S2 -> GO -> Rl
+              |S1 -> J1 -> |S2
+              |S1 -> J2 -> |S2
+	}
+}
+
+activity OpenGripper {
+
+	actions {
+		Cl: claim RobotArm
+		Rl: release RobotArm
+
+		GO: RobotArm.gripper.open
+	}
+	action flow {
+		Cl -> GO -> Rl
+	}
+}
+
+activity CloseGripper {
+
+	actions {
+		Cl: claim RobotArm
+		Rl: release RobotArm
+
+		GC: RobotArm.gripper.close
+	}
+	action flow {
+		Cl -> GC -> Rl
+	}
+}

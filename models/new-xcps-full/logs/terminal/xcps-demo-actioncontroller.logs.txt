@@ -1,0 +1,1156 @@
+Operation mode: TTA
+Reading mapping file: mapping.yaml.
+Creating xCPS API.
+server address: 127.0.0.1
+server port: 3000
+[2025-02-14 14:07:18] [devel] endpoint constructor
+[2025-02-14 14:07:18] [devel] client constructor
+[2025-02-14 14:07:18] [connect] Successful connection
+[2025-02-14 14:07:18] [connect] WebSocket Connection 127.0.0.1:3000 v-2 "WebSocket++/0.8.2" /socket.io/?EIO=4&transport=websocket&t=1739538438 101
+Socket.IO is open '/'
+Socket.IO is open '/hal'
+Polling all inputs
+All inputs initialized
+Initializing peripherals.
+Initializing arm 1
+Initializing arm 2
+Arms initialized
+[Info] Accepting connection from Activity Execution Engine
+[Info] Accepted connection
+[Info] Start ID: 3040, at: 1475176µs ; action: move PickPlace.yzMotor to At_Belt with speed profile normal
+[Info] Start ID: 3043, at: 1484434µs ; action: Belt2.stopper2.disable
+[Info] Start ID: 3039, at: 1484449µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Start ID: 3038, at: 1484460µs ; action: IndexingTable1.aligner.alignWithBelt
+[Info] Start ID: 3042, at: 1484492µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Start ID: 3041, at: 1484546µs ; action: Belt1.stopper5.disable
+[Info] Start ID: 3205, at: 1484566µs ; action: move Arm1.xyz to Above_Storage1x1 with speed profile normal
+[Info] Start ID: 3209, at: 1484575µs ; action: move Arm2.xyz to At_Belt5 with speed profile normal
+[Info] Start ID: 3206, at: 1484608µs ; action: Switch4.switch.disable
+[Info] Start ID: 3207, at: 1484624µs ; action: Belt4.stopper6.enable
+[Info] Completed ID: 3039, at: 1484996µs
+[Info] Completed ID: 3042, at: 1485002µs
+[Info] Completed ID: 3038, at: 1485039µs
+[Info] Completed ID: 3207, at: 1694916µs
+[Info] Completed ID: 3043, at: 1694917µs
+[Info] Completed ID: 3041, at: 1694934µs
+[Info] Completed ID: 3206, at: 1989553µs
+[Info] Completed ID: 3040, at: 1989551µs
+[Info] Start ID: 3045, at: 2050933µs ; action: Belt2.stopper3.disable
+[Info] Start ID: 3044, at: 2110733µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3045, at: 2251909µs
+[Info] Start ID: 4462, at: 2266382µs ; action: IndexingTable1.aligner.alignWithBelt
+[Info] Start ID: 3208, at: 2266414µs ; action: Belt1.motor.disable
+[Info] Start ID: 3204, at: 2266425µs ; action: Belt2.stopper2.enable
+[Info] Completed ID: 4462, at: 2266431µs
+[Info] Completed ID: 3044, at: 2282396µs
+[Info] Completed ID: 3208, at: 2375713µs
+[Info] Completed ID: 3204, at: 2468949µs
+[Info] Completed ID: 3209, at: 3879813µs
+[Info] Completed ID: 3205, at: 4937743µs
+[Info] Start ID: 3210, at: 4941071µs ; action: move Arm1.xyz to At_Storage1x1 with speed profile normal
+[Info] Completed ID: 3210, at: 6013779µs
+[Info] Start ID: 3211, at: 6016657µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 3211, at: 6529343µs
+[Info] Start ID: 3212, at: 6531345µs ; action: move Arm1.xyz to Above_Storage1x1 with speed profile normal
+[Info] Completed ID: 3212, at: 7589216µs
+[Info] Start ID: 3213, at: 7597653µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3213, at: 9064290µs
+[Info] Start ID: 3214, at: 9066183µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 3214, at: 9913706µs
+[Info] Start ID: 3215, at: 9914020µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3215, at: 10924143µs
+[Info] Start ID: 3216, at: 10980438µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 3216, at: 11156755µs
+[Info] Start ID: 3218, at: 11157068µs ; action: move Arm1.xyz to Above_Storage1x2 with speed profile normal
+[Info] Start ID: 3217, at: 11157110µs ; action: Belt1.stopper5.enable
+[Info] Completed ID: 3217, at: 11358729µs
+[Info] Start ID: 3219, at: 11363721µs ; action: Belt1.motor.enable
+[Info] Completed ID: 3219, at: 11467332µs
+[Info] Start ID: 3221, at: 11483097µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 3218, at: 13070616µs
+[Info] Start ID: 3220, at: 13081174µs ; action: move Arm1.xyz to At_Storage1x2 with speed profile normal
+[Info] Completed ID: 3220, at: 14147688µs
+[Info] Start ID: 3222, at: 14149866µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 3222, at: 14662100µs
+[Info] Start ID: 3224, at: 14683333µs ; action: move Arm1.xyz to Above_Storage1x2 with speed profile normal
+[Info] Completed ID: 3221, at: 14985116µs
+[Info] Start ID: 3223, at: 14985490µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3223, at: 15094055µs
+[Info] Start ID: 3226, at: 15094327µs ; action: Belt1.motor.enable
+[Info] Start ID: 3225, at: 15094346µs ; action: Belt1.stopper5.disable
+[Info] Completed ID: 3226, at: 15203406µs
+[Info] Start ID: 3229, at: 15235102µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 3225, at: 15296565µs
+[Info] Start ID: 3228, at: 15299247µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3228, at: 15403760µs
+[Info] Start ID: 3231, at: 15571659µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 3229, at: 15639025µs
+[Info] Start ID: 3232, at: 15649687µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3224, at: 15732091µs
+[Info] Start ID: 3227, at: 15734843µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3232, at: 15764220µs
+[Info] Start ID: 3234, at: 15764863µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3234, at: 15873843µs
+[Info] Completed ID: 3227, at: 16947378µs
+[Info] Start ID: 3230, at: 16950547µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 3231, at: 17178525µs
+[Info] Start ID: 3233, at: 17182582µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3233, at: 17287503µs
+[Info] Start ID: 3235, at: 17302772µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 3235, at: 17507816µs
+[Info] Start ID: 3237, at: 17516672µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3230, at: 17772130µs
+[Info] Start ID: 3236, at: 17783211µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3237, at: 17975654µs
+[Info] Start ID: 3239, at: 17983225µs ; action: Turner.gripper.grab
+[Info] Completed ID: 3239, at: 18240687µs
+[Info] Start ID: 3242, at: 18261697µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3242, at: 18707879µs
+[Info] Start ID: 3244, at: 18712445µs ; action: Turner.turner.flip_left
+[Info] Completed ID: 3236, at: 18785672µs
+[Info] Start ID: 3238, at: 18799849µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 3238, at: 18971704µs
+[Info] Start ID: 3480, at: 18982327µs ; action: move Arm1.xyz to Above_Storage2x1 with speed profile normal
+[Info] Start ID: 3240, at: 18982373µs ; action: Belt1.stopper5.enable
+[Info] Completed ID: 3240, at: 19186520µs
+[Info] Start ID: 3243, at: 19188255µs ; action: Belt1.motor.enable
+[Info] Completed ID: 3243, at: 19297160µs
+[Info] Start ID: 3245, at: 19297549µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 3244, at: 19419426µs
+[Info] Start ID: 3246, at: 19421060µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3246, at: 19868392µs
+[Info] Start ID: 3248, at: 19881986µs ; action: Turner.gripper.ungrab
+[Info] Completed ID: 3248, at: 20133868µs
+[Info] Start ID: 3249, at: 20148423µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3249, at: 20602529µs
+[Info] Start ID: 3251, at: 20666723µs ; action: Turner.turner.flip_right
+[Info] Start ID: 3250, at: 20666757µs ; action: Belt2.stopper3.enable
+[Info] Completed ID: 3250, at: 20869266µs
+[Info] Start ID: 3252, at: 20888347µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3252, at: 20995051µs
+[Info] Start ID: 3254, at: 21084476µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3480, at: 21240865µs
+[Info] Start ID: 3486, at: 21242509µs ; action: move Arm1.xyz to At_Storage2x1 with speed profile normal
+[Info] Completed ID: 3251, at: 21377413µs
+[Info] Completed ID: 3486, at: 22306937µs
+[Info] Start ID: 3487, at: 22497528µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 3245, at: 22805612µs
+[Info] Start ID: 3247, at: 22817562µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3247, at: 22932039µs
+[Info] Completed ID: 3487, at: 23010873µs
+[Info] Start ID: 3488, at: 23015573µs ; action: move Arm1.xyz to Above_Storage2x1 with speed profile normal
+[Info] Completed ID: 3488, at: 24067574µs
+[Info] Start ID: 3489, at: 24068155µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3254, at: 24598041µs
+[Info] Start ID: 3255, at: 24600508µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3255, at: 24707548µs
+[Info] Start ID: 3256, at: 24715496µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3256, at: 24924852µs
+[Info] Start ID: 3258, at: 24930598µs ; action: Belt3.stopper4.enable
+[Info] Start ID: 3257, at: 24930621µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3257, at: 25144561µs
+[Info] Completed ID: 3258, at: 25144552µs
+[Info] Start ID: 3259, at: 25149177µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3259, at: 25255653µs
+[Info] Start ID: 3260, at: 25267176µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3489, at: 25646360µs
+[Info] Start ID: 3490, at: 25646816µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 3490, at: 26480455µs
+[Info] Completed ID: 3260, at: 28771847µs
+[Info] Start ID: 3261, at: 28784047µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3261, at: 28896251µs
+[Info] Start ID: 3262, at: 28900952µs ; action: Belt3.motor.enable
+[Info] Completed ID: 3262, at: 29005551µs
+[Info] Start ID: 3263, at: 29014193µs ; action: Belt3.area.traverseDuration2
+[Info] Completed ID: 3263, at: 31525934µs
+[Info] Start ID: 3264, at: 31534339µs ; action: Belt3.motor.disable
+[Info] Completed ID: 3264, at: 31634861µs
+[Info] Start ID: 3265, at: 31641339µs ; action: Belt3.stopper4.disable
+[Info] Completed ID: 3265, at: 31856704µs
+[Info] Start ID: 3266, at: 31899976µs ; action: Belt2.stopper2.enable
+[Info] Completed ID: 3266, at: 32104168µs
+[Info] Start ID: 3267, at: 32119833µs ; action: Belt1.stopper5.disable
+[Info] Start ID: 3268, at: 32119882µs ; action: Belt1.motor.enable
+[Info] Completed ID: 3268, at: 32228428µs
+[Info] Start ID: 3270, at: 32234041µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 3267, at: 32321155µs
+[Info] Start ID: 3269, at: 32334391µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3269, at: 32444448µs
+[Info] Start ID: 3271, at: 32447785µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 3270, at: 32646809µs
+[Info] Start ID: 3272, at: 32647188µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3272, at: 32756638µs
+[Info] Start ID: 3484, at: 32767253µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3484, at: 32880515µs
+[Info] Start ID: 3491, at: 32881183µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3491, at: 33891315µs
+[Info] Start ID: 3492, at: 33967001µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 3271, at: 34063183µs
+[Info] Start ID: 3273, at: 34068131µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3492, at: 34140847µs
+[Info] Completed ID: 3273, at: 34171485µs
+[Info] Start ID: 3493, at: 34250721µs ; action: Belt1.stopper5.enable
+[Info] Start ID: 3494, at: 34250765µs ; action: move Arm1.xyz to Above_Storage2x2 with speed profile normal
+[Info] Start ID: 3275, at: 34250886µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 3493, at: 34451900µs
+[Info] Completed ID: 3275, at: 34451917µs
+[Info] Start ID: 3495, at: 34464045µs ; action: Belt1.motor.enable
+[Info] Start ID: 3276, at: 34464149µs ; action: Belt2.stopper3.enable
+[Info] Completed ID: 3495, at: 34574527µs
+[Info] Start ID: 3497, at: 34580239µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 3276, at: 34669826µs
+[Info] Start ID: 3277, at: 34670085µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3277, at: 34778829µs
+[Info] Start ID: 3278, at: 34785586µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3494, at: 36166657µs
+[Info] Start ID: 3496, at: 36167715µs ; action: move Arm1.xyz to At_Storage2x2 with speed profile normal
+[Info] Completed ID: 3496, at: 37237097µs
+[Info] Start ID: 3498, at: 37237880µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 3498, at: 37751465µs
+[Info] Start ID: 3500, at: 37767587µs ; action: move Arm1.xyz to Above_Storage2x2 with speed profile normal
+[Info] Completed ID: 3497, at: 38094435µs
+[Info] Start ID: 3499, at: 38101021µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3499, at: 38216746µs
+[Info] Completed ID: 3278, at: 38294483µs
+[Info] Start ID: 3279, at: 38299489µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3279, at: 38404912µs
+[Info] Start ID: 3280, at: 38405218µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3280, at: 38608429µs
+[Info] Start ID: 3281, at: 38608890µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3281, at: 38715387µs
+[Info] Start ID: 3282, at: 38717215µs ; action: Belt2.area.traverseDuration1
+[Info] Completed ID: 3500, at: 38840467µs
+[Info] Start ID: 3503, at: 38851156µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3282, at: 39523655µs
+[Info] Start ID: 3283, at: 39524349µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3283, at: 39631547µs
+[Info] Start ID: 3284, at: 40000783µs ; action: Switch2.switch.enable
+[Info] Completed ID: 3503, at: 40410646µs
+[Info] Completed ID: 3284, at: 40502790µs
+[Info] Start ID: 3506, at: 40534942µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Start ID: 3483, at: 40550384µs ; action: Belt2.stopper2.enable
+[Info] Start ID: 3285, at: 40550422µs ; action: Switch2.switch.disable
+[Info] Completed ID: 3483, at: 40754440µs
+[Info] Start ID: 3501, at: 40754777µs ; action: Belt1.motor.enable
+[Info] Start ID: 3502, at: 40754808µs ; action: Belt1.stopper5.disable
+[Info] Completed ID: 3501, at: 40863172µs
+[Info] Start ID: 3504, at: 40864873µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 3502, at: 40955949µs
+[Info] Start ID: 3505, at: 40956269µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3285, at: 41066157µs
+[Info] Completed ID: 3505, at: 41066169µs
+[Info] Start ID: 3287, at: 41084679µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Start ID: 3508, at: 41084782µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 3504, at: 41265010µs
+[Info] Start ID: 3507, at: 41280843µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3506, at: 41372186µs
+[Info] Completed ID: 3507, at: 41387852µs
+[Info] Start ID: 3509, at: 41401382µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3509, at: 41511757µs
+[Info] Start ID: 3511, at: 41512293µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3287, at: 41650683µs
+[Info] Start ID: 3288, at: 41669165µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 3288, at: 42242379µs
+[Info] Start ID: 3289, at: 42251897µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 3511, at: 42522544µs
+[Info] Start ID: 3513, at: 42567355µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 3508, at: 42696214µs
+[Info] Start ID: 3510, at: 42700682µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3513, at: 42742508µs
+[Info] Start ID: 3759, at: 42742808µs ; action: move Arm1.xyz to Above_Storage3x1 with speed profile normal
+[Info] Start ID: 3515, at: 42742831µs ; action: Belt1.stopper5.enable
+[Info] Completed ID: 3510, at: 42804175µs
+[Info] Completed ID: 3289, at: 42820076µs
+[Info] Start ID: 3512, at: 42828705µs ; action: Belt2.stopper2.disable
+[Info] Start ID: 3291, at: 42829022µs ; action: move PickPlace.yzMotor to At_Belt with speed profile normal
+[Info] Start ID: 3290, at: 42829044µs ; action: Switch3.switch.enable
+[Info] Completed ID: 3515, at: 42946574µs
+[Info] Start ID: 3518, at: 42968853µs ; action: Belt1.motor.enable
+[Info] Completed ID: 3512, at: 43040041µs
+[Info] Start ID: 3514, at: 43047717µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3518, at: 43070315µs
+[Info] Completed ID: 3290, at: 43334114µs
+[Info] Completed ID: 3291, at: 43334127µs
+[Info] Completed ID: 3514, at: 43504550µs
+[Info] Start ID: 3520, at: 43635704µs ; action: Belt1.area.traverseDuration2
+[Info] Start ID: 3292, at: 43817898µs ; action: PickPlace.vacuum.grab
+[Info] Completed ID: 3292, at: 43818050µs
+[Info] Start ID: 3517, at: 43819216µs ; action: Turner.gripper.grab
+[Info] Start ID: 3293, at: 43819349µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3293, at: 44000810µs
+[Info] Start ID: 3294, at: 44004104µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 3517, at: 44077233µs
+[Info] Start ID: 3519, at: 44077732µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3519, at: 44532235µs
+[Info] Start ID: 3521, at: 44533370µs ; action: Turner.turner.flip_left
+[Info] Completed ID: 3294, at: 44687969µs
+[Info] Start ID: 3295, at: 44702748µs ; action: move PickPlace.yzMotor to At_Table with speed profile normal
+[Info] Completed ID: 3759, at: 45004002µs
+[Info] Start ID: 3762, at: 45033615µs ; action: move Arm1.xyz to At_Storage3x1 with speed profile normal
+[Info] Completed ID: 3295, at: 45206348µs
+[Info] Start ID: 3296, at: 45220159µs ; action: PickPlace.vacuum.ungrab
+[Info] Completed ID: 3296, at: 45220391µs
+[Info] Start ID: 3297, at: 45220636µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 3521, at: 45237055µs
+[Info] Start ID: 3523, at: 45238319µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3297, at: 45314068µs
+[Info] Start ID: 3298, at: 45318419µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3523, at: 45684558µs
+[Info] Start ID: 3524, at: 45691996µs ; action: Turner.gripper.ungrab
+[Info] Completed ID: 3524, at: 45948726µs
+[Info] Start ID: 3525, at: 45948982µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3298, at: 46011515µs
+[Info] Start ID: 3301, at: 46012269µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 3762, at: 46090551µs
+[Info] Start ID: 3763, at: 46101471µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 3525, at: 46401512µs
+[Info] Start ID: 3526, at: 46415786µs ; action: Belt2.stopper3.enable
+[Info] Start ID: 3527, at: 46415828µs ; action: Turner.turner.flip_right
+[Info] Completed ID: 3301, at: 46573078µs
+[Info] Start ID: 3302, at: 46581381µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 3763, at: 46604510µs
+[Info] Completed ID: 3526, at: 46619696µs
+[Info] Start ID: 3764, at: 46635694µs ; action: move Arm1.xyz to Above_Storage3x1 with speed profile normal
+[Info] Start ID: 3528, at: 46667412µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3528, at: 46776193µs
+[Info] Start ID: 3530, at: 46782417µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3527, at: 47119666µs
+[Info] Completed ID: 3302, at: 47135908µs
+[Info] Start ID: 3303, at: 47142135µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 3520, at: 47150799µs
+[Info] Start ID: 3522, at: 47151119µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3522, at: 47260632µs
+[Info] Completed ID: 3303, at: 47711396µs
+[Info] Completed ID: 3764, at: 47711424µs
+[Info] Start ID: 3304, at: 47721572µs ; action: Switch3.switch.disable
+[Info] Start ID: 3765, at: 47723471µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3304, at: 48235240µs
+[Info] Start ID: 3307, at: 48235975µs ; action: Switch5.switch.disable
+[Info] Completed ID: 3307, at: 48748113µs
+[Info] Start ID: 3308, at: 48748780µs ; action: Belt4.motor.enable
+[Info] Completed ID: 3308, at: 48858011µs
+[Info] Start ID: 3309, at: 48869388µs ; action: Belt4.area.traverseDuration1
+[Info] Completed ID: 3765, at: 49622221µs
+[Info] Start ID: 3766, at: 49632019µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 3530, at: 50288234µs
+[Info] Start ID: 3531, at: 50302653µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3531, at: 50414104µs
+[Info] Start ID: 3532, at: 50418783µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3766, at: 50460862µs
+[Info] Completed ID: 3532, at: 50631316µs
+[Info] Start ID: 3533, at: 50631806µs ; action: Belt3.stopper4.enable
+[Info] Start ID: 3534, at: 50631849µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3533, at: 50832194µs
+[Info] Completed ID: 3534, at: 50832196µs
+[Info] Start ID: 3535, at: 50897095µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3535, at: 51006564µs
+[Info] Start ID: 3536, at: 51019241µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3309, at: 53874976µs
+[Info] Start ID: 3310, at: 53881642µs ; action: Belt4.motor.disable
+[Info] Completed ID: 3310, at: 53984967µs
+[Info] Start ID: 3311, at: 53992762µs ; action: Belt4.stopper6.disable
+[Info] Completed ID: 3311, at: 54201861µs
+[Info] Start ID: 3312, at: 54202788µs ; action: Belt5.motor.enable
+[Info] Completed ID: 3312, at: 54312331µs
+[Info] Start ID: 3315, at: 54318460µs ; action: Belt5.sensor.moveToSensor20
+[Info] Completed ID: 3536, at: 54528455µs
+[Info] Start ID: 3537, at: 54536304µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3537, at: 54651379µs
+[Info] Start ID: 3538, at: 54667221µs ; action: Belt3.motor.enable
+[Info] Completed ID: 3538, at: 54774836µs
+[Info] Start ID: 3539, at: 54785869µs ; action: Belt3.area.traverseDuration2
+[Info] Completed ID: 3539, at: 57297605µs
+[Info] Start ID: 3540, at: 57302766µs ; action: Belt3.motor.disable
+[Info] Completed ID: 3315, at: 57373802µs
+[Info] Start ID: 3316, at: 57374214µs ; action: Belt5.motor.disable
+[Info] Completed ID: 3540, at: 57405721µs
+[Info] Start ID: 3541, at: 57419268µs ; action: Belt3.stopper4.disable
+[Info] Completed ID: 3316, at: 57484701µs
+[Info] Start ID: 3482, at: 57485371µs ; action: Belt4.stopper6.enable
+[Info] Start ID: 3481, at: 57485412µs ; action: Switch4.switch.disable
+[Info] Start ID: 3317, at: 57485427µs ; action: Belt5.motor.disable
+[Info] Completed ID: 3317, at: 57594471µs
+[Info] Start ID: 3320, at: 57598921µs ; action: Arm2.clamp.grab
+[Info] Completed ID: 3541, at: 57626061µs
+[Info] Start ID: 3542, at: 57655018µs ; action: Belt2.stopper2.enable
+[Info] Completed ID: 3482, at: 57687093µs
+[Info] Completed ID: 3542, at: 57858066µs
+[Info] Start ID: 3543, at: 57934936µs ; action: Belt1.motor.enable
+[Info] Start ID: 3544, at: 57934972µs ; action: Belt1.stopper5.disable
+[Info] Completed ID: 3481, at: 57997371µs
+[Info] Completed ID: 3543, at: 58043763µs
+[Info] Start ID: 3545, at: 58052120µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 3320, at: 58106491µs
+[Info] Start ID: 3321, at: 58110100µs ; action: move Arm2.xyz to Before_Belt5 with speed profile normal
+[Info] Completed ID: 3544, at: 58136699µs
+[Info] Start ID: 3546, at: 58138802µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3546, at: 58246112µs
+[Info] Start ID: 3548, at: 58246482µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 3545, at: 58466621µs
+[Info] Start ID: 3547, at: 58469218µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3547, at: 58574257µs
+[Info] Start ID: 3756, at: 58577537µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3756, at: 58684964µs
+[Info] Start ID: 3767, at: 58686176µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3321, at: 58917968µs
+[Info] Start ID: 3322, at: 58952619µs ; action: move Arm2.xyz to Above_Storage5x5 with speed profile normal
+[Info] Completed ID: 3322, at: 59213760µs
+[Info] Start ID: 3323, at: 59218972µs ; action: move Arm2.xyz to At_Storage5x5 with speed profile normal
+[Info] Completed ID: 3767, at: 59697568µs
+[Info] Start ID: 3768, at: 59697962µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 3548, at: 59853101µs
+[Info] Completed ID: 3768, at: 59868611µs
+[Info] Completed ID: 3323, at: 60272483µs
+[Info] Start ID: 3550, at: 60357347µs ; action: Belt2.motor.disable
+[Info] Start ID: 3769, at: 60357595µs ; action: move Arm1.xyz to Above_Storage3x2 with speed profile normal
+[Info] Start ID: 3770, at: 60357622µs ; action: Belt1.stopper5.enable
+[Info] Start ID: 3324, at: 60357775µs ; action: Arm2.clamp.ungrab
+[Info] Completed ID: 3550, at: 60462084µs
+[Info] Start ID: 3551, at: 60482682µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 3770, at: 60571427µs
+[Info] Start ID: 3772, at: 60575278µs ; action: Belt1.motor.enable
+[Info] Completed ID: 3772, at: 60680611µs
+[Info] Start ID: 3774, at: 60685932µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 3551, at: 60695839µs
+[Info] Start ID: 3552, at: 60699423µs ; action: Belt2.stopper3.enable
+[Info] Completed ID: 3552, at: 60913378µs
+[Info] Start ID: 3553, at: 60913723µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3553, at: 61020898µs
+[Info] Start ID: 3554, at: 61026485µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3324, at: 61361764µs
+[Info] Start ID: 3325, at: 61366276µs ; action: move Arm2.xyz to Above_Storage5x5 with speed profile normal
+[Info] Completed ID: 3769, at: 62279876µs
+[Info] Start ID: 3771, at: 62288969µs ; action: move Arm1.xyz to At_Storage3x2 with speed profile normal
+[Info] Completed ID: 3325, at: 62420610µs
+[Info] Start ID: 3485, at: 62421868µs ; action: move Arm2.xyz to At_Belt5 with speed profile normal
+[Info] Completed ID: 3485, at: 63243286µs
+[Info] Completed ID: 3771, at: 63336871µs
+[Info] Start ID: 3773, at: 63352297µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 3773, at: 63864830µs
+[Info] Start ID: 3775, at: 63866004µs ; action: move Arm1.xyz to Above_Storage3x2 with speed profile normal
+[Info] Completed ID: 3774, at: 64189772µs
+[Info] Start ID: 3776, at: 64198730µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3776, at: 64300869µs
+[Info] Completed ID: 3554, at: 64534145µs
+[Info] Start ID: 3555, at: 64534463µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3555, at: 64644825µs
+[Info] Start ID: 3556, at: 64676299µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3556, at: 64878761µs
+[Info] Start ID: 3557, at: 64885349µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3775, at: 64925899µs
+[Info] Start ID: 3777, at: 64931616µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3557, at: 64988902µs
+[Info] Start ID: 3558, at: 64989207µs ; action: Belt2.area.traverseDuration1
+[Info] Completed ID: 3558, at: 65795661µs
+[Info] Start ID: 3559, at: 65805509µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3559, at: 65920689µs
+[Info] Start ID: 3560, at: 65921084µs ; action: Switch2.switch.enable
+[Info] Completed ID: 3560, at: 66432357µs
+[Info] Start ID: 3561, at: 66451697µs ; action: Switch2.switch.disable
+[Info] Start ID: 3760, at: 66451741µs ; action: Belt2.stopper2.enable
+[Info] Completed ID: 3760, at: 66652780µs
+[Info] Start ID: 3778, at: 66654740µs ; action: Belt1.motor.enable
+[Info] Start ID: 3779, at: 66654764µs ; action: Belt1.stopper5.disable
+[Info] Completed ID: 3778, at: 66762844µs
+[Info] Start ID: 3781, at: 66770706µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 3777, at: 66841869µs
+[Info] Start ID: 3780, at: 66854750µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 3779, at: 66857270µs
+[Info] Start ID: 3782, at: 66862167µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3561, at: 66967157µs
+[Info] Completed ID: 3782, at: 66967162µs
+[Info] Start ID: 3563, at: 66969220µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Start ID: 3784, at: 66988594µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 3781, at: 67185849µs
+[Info] Start ID: 3783, at: 67186235µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3783, at: 67293476µs
+[Info] Start ID: 3785, at: 67302111µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3785, at: 67402470µs
+[Info] Completed ID: 3563, at: 67542132µs
+[Info] Start ID: 3564, at: 67542779µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 3780, at: 67680622µs
+[Info] Start ID: 3787, at: 67685784µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3564, at: 68113056µs
+[Info] Start ID: 3565, at: 68122792µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 3784, at: 68598101µs
+[Info] Completed ID: 3787, at: 68691764µs
+[Info] Completed ID: 3565, at: 68691939µs
+[Info] Start ID: 3786, at: 68787288µs ; action: Belt2.motor.disable
+[Info] Start ID: 3789, at: 68788915µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Start ID: 3567, at: 68789265µs ; action: move PickPlace.yzMotor to At_Belt with speed profile normal
+[Info] Start ID: 3566, at: 68789334µs ; action: Switch3.switch.enable
+[Info] Completed ID: 3786, at: 68894226µs
+[Info] Start ID: 3788, at: 68896324µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 3789, at: 68972371µs
+[Info] Start ID: 4032, at: 68972935µs ; action: move Arm1.xyz to Above_Storage4x1 with speed profile normal
+[Info] Start ID: 3791, at: 68972991µs ; action: Belt1.stopper5.enable
+[Info] Completed ID: 3788, at: 69097967µs
+[Info] Start ID: 3790, at: 69101249µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3791, at: 69176548µs
+[Info] Start ID: 3794, at: 69187700µs ; action: Belt1.motor.enable
+[Info] Completed ID: 3794, at: 69302416µs
+[Info] Completed ID: 3567, at: 69302417µs
+[Info] Completed ID: 3566, at: 69302419µs
+[Info] Start ID: 3796, at: 69302945µs ; action: Belt1.area.traverseDuration2
+[Info] Start ID: 3568, at: 69302985µs ; action: PickPlace.vacuum.grab
+[Info] Completed ID: 3568, at: 69303111µs
+[Info] Start ID: 3569, at: 69304902µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3569, at: 69487513µs
+[Info] Start ID: 3570, at: 69501981µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 3790, at: 69564784µs
+[Info] Start ID: 3793, at: 69565132µs ; action: Turner.gripper.grab
+[Info] Completed ID: 3793, at: 69826035µs
+[Info] Completed ID: 3570, at: 70198688µs
+[Info] Start ID: 3795, at: 70272766µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Start ID: 3571, at: 70277043µs ; action: move PickPlace.yzMotor to At_Table with speed profile normal
+[Info] Completed ID: 3795, at: 70726545µs
+[Info] Start ID: 3797, at: 70727010µs ; action: Turner.turner.flip_left
+[Info] Completed ID: 3571, at: 70789298µs
+[Info] Start ID: 3572, at: 70872804µs ; action: PickPlace.vacuum.ungrab
+[Info] Completed ID: 3572, at: 70873089µs
+[Info] Start ID: 3573, at: 70896018µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 3573, at: 70977223µs
+[Info] Start ID: 3574, at: 70977674µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4032, at: 71259766µs
+[Info] Start ID: 4038, at: 71271473µs ; action: move Arm1.xyz to At_Storage4x1 with speed profile normal
+[Info] Completed ID: 3797, at: 71430888µs
+[Info] Start ID: 3799, at: 71435265µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3574, at: 71663638µs
+[Info] Start ID: 3576, at: 71666443µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 3799, at: 71898088µs
+[Info] Start ID: 3800, at: 71898623µs ; action: Turner.gripper.ungrab
+[Info] Completed ID: 3800, at: 72162131µs
+[Info] Start ID: 3801, at: 72162495µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 3576, at: 72240746µs
+[Info] Start ID: 3578, at: 72242219µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4038, at: 72331447µs
+[Info] Start ID: 4039, at: 72335956µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 3801, at: 72608444µs
+[Info] Start ID: 3803, at: 72608716µs ; action: Belt2.stopper3.enable
+[Info] Start ID: 3802, at: 72608738µs ; action: Turner.turner.flip_right
+[Info] Completed ID: 3803, at: 72809872µs
+[Info] Completed ID: 3796, at: 72809871µs
+[Info] Completed ID: 3578, at: 72809977µs
+[Info] Start ID: 3805, at: 72816151µs ; action: Belt2.motor.enable
+[Info] Start ID: 3798, at: 72816410µs ; action: Belt1.motor.disable
+[Info] Start ID: 3579, at: 72816685µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4039, at: 72840729µs
+[Info] Start ID: 4040, at: 72842864µs ; action: move Arm1.xyz to Above_Storage4x1 with speed profile normal
+[Info] Completed ID: 3798, at: 72919536µs
+[Info] Completed ID: 3805, at: 72919539µs
+[Info] Start ID: 3806, at: 72921858µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3802, at: 73312662µs
+[Info] Completed ID: 3579, at: 73390854µs
+[Info] Start ID: 3580, at: 73391690µs ; action: Switch3.switch.disable
+[Info] Completed ID: 3580, at: 73903378µs
+[Info] Completed ID: 4040, at: 73903383µs
+[Info] Start ID: 3583, at: 74036383µs ; action: Switch5.switch.disable
+[Info] Start ID: 4041, at: 74036506µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3583, at: 74538199µs
+[Info] Start ID: 3584, at: 74538727µs ; action: Belt4.motor.enable
+[Info] Completed ID: 3584, at: 74646787µs
+[Info] Start ID: 3585, at: 74654219µs ; action: Belt4.area.traverseDuration1
+[Info] Completed ID: 4041, at: 76316380µs
+[Info] Start ID: 4042, at: 76316790µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 3806, at: 76424796µs
+[Info] Start ID: 3807, at: 76430936µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3807, at: 76533671µs
+[Info] Start ID: 3808, at: 76535915µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3808, at: 76749614µs
+[Info] Start ID: 3810, at: 76753246µs ; action: Belt2.stopper3.disable
+[Info] Start ID: 3809, at: 76753283µs ; action: Belt3.stopper4.enable
+[Info] Completed ID: 3809, at: 76968099µs
+[Info] Completed ID: 3810, at: 76968098µs
+[Info] Start ID: 3811, at: 76972268µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3811, at: 77076618µs
+[Info] Start ID: 3812, at: 77105273µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 4042, at: 77155334µs
+[Info] Completed ID: 3585, at: 79656735µs
+[Info] Start ID: 3586, at: 79686622µs ; action: Belt4.motor.disable
+[Info] Completed ID: 3586, at: 79799413µs
+[Info] Start ID: 3587, at: 79803631µs ; action: Belt4.stopper6.disable
+[Info] Completed ID: 3587, at: 80016249µs
+[Info] Start ID: 3588, at: 80020282µs ; action: Belt5.motor.enable
+[Info] Completed ID: 3588, at: 80126140µs
+[Info] Start ID: 3591, at: 80136393µs ; action: Belt5.sensor.moveToSensor20
+[Info] Completed ID: 3812, at: 80609516µs
+[Info] Start ID: 3813, at: 80612316µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3813, at: 80718660µs
+[Info] Start ID: 3814, at: 80719170µs ; action: Belt3.motor.enable
+[Info] Completed ID: 3814, at: 80827313µs
+[Info] Start ID: 3815, at: 80921652µs ; action: Belt3.area.traverseDuration2
+[Info] Completed ID: 3591, at: 83180929µs
+[Info] Start ID: 3592, at: 83185890µs ; action: Belt5.motor.disable
+[Info] Completed ID: 3592, at: 83290685µs
+[Info] Start ID: 3758, at: 83391714µs ; action: Switch4.switch.disable
+[Info] Start ID: 3595, at: 83391765µs ; action: Belt5.motor.disable
+[Info] Start ID: 3761, at: 83391776µs ; action: Belt4.stopper6.enable
+[Info] Completed ID: 3815, at: 83429541µs
+[Info] Start ID: 3816, at: 83436662µs ; action: Belt3.motor.disable
+[Info] Completed ID: 3595, at: 83492530µs
+[Info] Start ID: 3596, at: 83502615µs ; action: Arm2.clamp.grab
+[Info] Completed ID: 3816, at: 83538641µs
+[Info] Start ID: 3817, at: 83554834µs ; action: Belt3.stopper4.disable
+[Info] Completed ID: 3761, at: 83601421µs
+[Info] Completed ID: 3817, at: 83757860µs
+[Info] Start ID: 3818, at: 83768064µs ; action: Belt2.stopper2.enable
+[Info] Completed ID: 3758, at: 83896702µs
+[Info] Completed ID: 3818, at: 83974858µs
+[Info] Start ID: 3819, at: 83976575µs ; action: Belt1.stopper5.disable
+[Info] Start ID: 3820, at: 83976606µs ; action: Belt1.motor.enable
+[Info] Completed ID: 3596, at: 84006805µs
+[Info] Start ID: 3597, at: 84007544µs ; action: move Arm2.xyz to Before_Belt5 with speed profile normal
+[Info] Completed ID: 3820, at: 84085673µs
+[Info] Start ID: 3822, at: 84103004µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 3819, at: 84177480µs
+[Info] Start ID: 3821, at: 84177938µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3821, at: 84287859µs
+[Info] Start ID: 3823, at: 84301081µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 3822, at: 84504845µs
+[Info] Start ID: 3824, at: 84519211µs ; action: Belt1.motor.disable
+[Info] Completed ID: 3824, at: 84630558µs
+[Info] Start ID: 4036, at: 84640351µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4036, at: 84740645µs
+[Info] Start ID: 4043, at: 84742758µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3597, at: 84818398µs
+[Info] Start ID: 3598, at: 84819047µs ; action: move Arm2.xyz to Above_Storage4x5 with speed profile normal
+[Info] Completed ID: 3598, at: 85458471µs
+[Info] Start ID: 3599, at: 85469526µs ; action: move Arm2.xyz to At_Storage4x5 with speed profile normal
+[Info] Completed ID: 4043, at: 85754560µs
+[Info] Start ID: 4044, at: 85755121µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 3823, at: 85910736µs
+[Info] Start ID: 3825, at: 85918584µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4044, at: 85942474µs
+[Info] Completed ID: 3825, at: 86019718µs
+[Info] Start ID: 4046, at: 86119477µs ; action: move Arm1.xyz to Above_Storage4x2 with speed profile normal
+[Info] Start ID: 4045, at: 86119514µs ; action: Belt1.stopper5.enable
+[Info] Start ID: 3827, at: 86119599µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 4045, at: 86329128µs
+[Info] Completed ID: 3827, at: 86329125µs
+[Info] Start ID: 3828, at: 86338723µs ; action: Belt2.stopper3.enable
+[Info] Start ID: 4047, at: 86338889µs ; action: Belt1.motor.enable
+[Info] Completed ID: 4047, at: 86454135µs
+[Info] Start ID: 4049, at: 86455123µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 3599, at: 86532636µs
+[Info] Start ID: 3600, at: 86533232µs ; action: Arm2.clamp.ungrab
+[Info] Completed ID: 3828, at: 86547802µs
+[Info] Start ID: 3829, at: 86557125µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3829, at: 86671553µs
+[Info] Start ID: 3830, at: 86671989µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3600, at: 87541938µs
+[Info] Start ID: 3601, at: 87552897µs ; action: move Arm2.xyz to Above_Storage4x5 with speed profile normal
+[Info] Completed ID: 4046, at: 88399017µs
+[Info] Start ID: 4048, at: 88402954µs ; action: move Arm1.xyz to At_Storage4x2 with speed profile normal
+[Info] Completed ID: 3601, at: 88601817µs
+[Info] Start ID: 3757, at: 88602708µs ; action: move Arm2.xyz to At_Belt5 with speed profile normal
+[Info] Completed ID: 3757, at: 89424946µs
+[Info] Completed ID: 4048, at: 89472482µs
+[Info] Start ID: 4050, at: 89662295µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 4049, at: 89969301µs
+[Info] Start ID: 4051, at: 89986525µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4051, at: 90092828µs
+[Info] Completed ID: 4050, at: 90170584µs
+[Info] Completed ID: 3830, at: 90186020µs
+[Info] Start ID: 4052, at: 90286339µs ; action: move Arm1.xyz to Above_Storage4x2 with speed profile normal
+[Info] Start ID: 3831, at: 90286435µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3831, at: 90391971µs
+[Info] Start ID: 3832, at: 90392628µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 3832, at: 90594175µs
+[Info] Start ID: 3833, at: 90601902µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3833, at: 90704910µs
+[Info] Start ID: 3834, at: 90719327µs ; action: Belt2.area.traverseDuration1
+[Info] Completed ID: 4052, at: 91344764µs
+[Info] Start ID: 4055, at: 91345303µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 3834, at: 91529857µs
+[Info] Start ID: 3835, at: 91553395µs ; action: Belt2.motor.disable
+[Info] Completed ID: 3835, at: 91669139µs
+[Info] Start ID: 3836, at: 91670027µs ; action: Switch2.switch.enable
+[Info] Completed ID: 3836, at: 92182983µs
+[Info] Start ID: 4037, at: 92185924µs ; action: Belt2.stopper2.enable
+[Info] Start ID: 3837, at: 92185967µs ; action: Switch2.switch.disable
+[Info] Completed ID: 4037, at: 92401606µs
+[Info] Start ID: 4054, at: 92402026µs ; action: Belt1.stopper5.disable
+[Info] Start ID: 4053, at: 92402070µs ; action: Belt1.motor.enable
+[Info] Completed ID: 4053, at: 92511454µs
+[Info] Start ID: 4056, at: 92517478µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 4054, at: 92605667µs
+[Info] Start ID: 4057, at: 92606497µs ; action: Belt2.motor.enable
+[Info] Completed ID: 3837, at: 92697417µs
+[Info] Completed ID: 4057, at: 92713068µs
+[Info] Start ID: 3839, at: 92853026µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Start ID: 4060, at: 92853281µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 4056, at: 92929955µs
+[Info] Start ID: 4059, at: 92933105µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4059, at: 93040669µs
+[Info] Start ID: 4061, at: 93043248µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4061, at: 93150674µs
+[Info] Completed ID: 3839, at: 93418030µs
+[Info] Start ID: 3840, at: 93424091µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4055, at: 93620836µs
+[Info] Start ID: 4058, at: 93623371µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 3840, at: 93993490µs
+[Info] Start ID: 3841, at: 94007825µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4058, at: 94455649µs
+[Info] Completed ID: 4060, at: 94455694µs
+[Info] Start ID: 4063, at: 94458654µs ; action: Arm1.clamp.ungrab
+[Info] Start ID: 4062, at: 94458830µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4062, at: 94562763µs
+[Info] Start ID: 4064, at: 94571807µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 3841, at: 94578364µs
+[Info] Start ID: 3842, at: 94592424µs ; action: Switch3.switch.enable
+[Info] Start ID: 3843, at: 94592457µs ; action: move PickPlace.yzMotor to At_Belt with speed profile normal
+[Info] Completed ID: 4064, at: 94780886µs
+[Info] Start ID: 4066, at: 94805318µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3843, at: 95105799µs
+[Info] Completed ID: 3842, at: 95105798µs
+[Info] Completed ID: 4066, at: 95261905µs
+[Info] Start ID: 3844, at: 95335746µs ; action: PickPlace.vacuum.grab
+[Info] Completed ID: 3844, at: 95335898µs
+[Info] Start ID: 4069, at: 95386524µs ; action: Turner.gripper.grab
+[Info] Start ID: 3845, at: 95386681µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4063, at: 95464619µs
+[Info] Start ID: 4065, at: 95468172µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 3845, at: 95574060µs
+[Info] Start ID: 3846, at: 95585610µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 4069, at: 95636124µs
+[Info] Completed ID: 4065, at: 95636147µs
+[Info] Start ID: 4071, at: 95636445µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Start ID: 4309, at: 95636541µs ; action: move Arm1.xyz to Above_Storage5x1 with speed profile normal
+[Info] Start ID: 4067, at: 95636553µs ; action: Belt1.stopper5.enable
+[Info] Completed ID: 4067, at: 95837035µs
+[Info] Start ID: 4070, at: 95838826µs ; action: Belt1.motor.enable
+[Info] Completed ID: 4070, at: 95944872µs
+[Info] Start ID: 4072, at: 95947818µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 4071, at: 96097722µs
+[Info] Start ID: 4073, at: 96099870µs ; action: Turner.turner.flip_left
+[Info] Completed ID: 3846, at: 96281764µs
+[Info] Start ID: 3847, at: 96282275µs ; action: move PickPlace.yzMotor to At_Table with speed profile normal
+[Info] Completed ID: 3847, at: 96792700µs
+[Info] Start ID: 3848, at: 96803966µs ; action: PickPlace.vacuum.ungrab
+[Info] Completed ID: 3848, at: 96804137µs
+[Info] Completed ID: 4073, at: 96808595µs
+[Info] Start ID: 3849, at: 96813585µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Start ID: 4075, at: 96814260µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 3849, at: 96885793µs
+[Info] Start ID: 3850, at: 96892558µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4075, at: 97258788µs
+[Info] Start ID: 4076, at: 97322907µs ; action: Turner.gripper.ungrab
+[Info] Completed ID: 3850, at: 97571231µs
+[Info] Completed ID: 4076, at: 97571228µs
+[Info] Start ID: 3853, at: 97571642µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Start ID: 4077, at: 97571720µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4077, at: 98024400µs
+[Info] Start ID: 4079, at: 98039475µs ; action: Belt2.stopper3.enable
+[Info] Start ID: 4078, at: 98039520µs ; action: Turner.turner.flip_right
+[Info] Completed ID: 3853, at: 98146502µs
+[Info] Start ID: 3854, at: 98147479µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4079, at: 98252780µs
+[Info] Start ID: 4081, at: 98253122µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4309, at: 98282382µs
+[Info] Start ID: 4314, at: 98283623µs ; action: move Arm1.xyz to At_Storage5x1 with speed profile normal
+[Info] Completed ID: 4081, at: 98359469µs
+[Info] Start ID: 4082, at: 98362084µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3854, at: 98715192µs
+[Info] Start ID: 3855, at: 98720498µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4078, at: 98746733µs
+[Info] Completed ID: 3855, at: 99273737µs
+[Info] Start ID: 3856, at: 99277585µs ; action: Switch3.switch.disable
+[Info] Completed ID: 4314, at: 99351383µs
+[Info] Start ID: 4315, at: 99392616µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 4072, at: 99458572µs
+[Info] Start ID: 4074, at: 99469253µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4074, at: 99584798µs
+[Info] Completed ID: 3856, at: 99789814µs
+[Info] Start ID: 3859, at: 99806381µs ; action: Switch5.switch.disable
+[Info] Completed ID: 4315, at: 99900881µs
+[Info] Start ID: 4316, at: 99901096µs ; action: move Arm1.xyz to Above_Storage5x1 with speed profile normal
+[Info] Completed ID: 3859, at: 100321275µs
+[Info] Start ID: 3860, at: 100322692µs ; action: Belt4.motor.enable
+[Info] Completed ID: 3860, at: 100431308µs
+[Info] Start ID: 3861, at: 100437607µs ; action: Belt4.area.traverseDuration1
+[Info] Completed ID: 4316, at: 100958336µs
+[Info] Start ID: 4317, at: 100973166µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 4082, at: 101871947µs
+[Info] Start ID: 4083, at: 101872982µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4083, at: 101982455µs
+[Info] Start ID: 4084, at: 101986485µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 4084, at: 102201602µs
+[Info] Start ID: 4085, at: 102206188µs ; action: Belt3.stopper4.enable
+[Info] Start ID: 4086, at: 102206225µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 4086, at: 102419064µs
+[Info] Completed ID: 4085, at: 102419093µs
+[Info] Start ID: 4087, at: 102423122µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4087, at: 102527979µs
+[Info] Start ID: 4088, at: 102537694µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 4317, at: 103619094µs
+[Info] Start ID: 4318, at: 103619408µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 4318, at: 104444601µs
+[Info] Completed ID: 3861, at: 105439349µs
+[Info] Start ID: 3862, at: 105440090µs ; action: Belt4.motor.disable
+[Info] Completed ID: 3862, at: 105546351µs
+[Info] Start ID: 3863, at: 105553403µs ; action: Belt4.stopper6.disable
+[Info] Completed ID: 3863, at: 105764860µs
+[Info] Start ID: 3866, at: 105803089µs ; action: Belt5.motor.enable
+[Info] Completed ID: 3866, at: 105906292µs
+[Info] Start ID: 3867, at: 105907068µs ; action: Belt5.sensor.moveToSensor20
+[Info] Completed ID: 4088, at: 106043534µs
+[Info] Start ID: 4089, at: 106045902µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4089, at: 106153312µs
+[Info] Start ID: 4090, at: 106153671µs ; action: Belt3.motor.enable
+[Info] Completed ID: 4090, at: 106261865µs
+[Info] Start ID: 4091, at: 106273655µs ; action: Belt3.area.traverseDuration2
+[Info] Completed ID: 4091, at: 108787761µs
+[Info] Start ID: 4092, at: 108788025µs ; action: Belt3.motor.disable
+[Info] Completed ID: 4092, at: 108897622µs
+[Info] Start ID: 4093, at: 108906288µs ; action: Belt3.stopper4.disable
+[Info] Completed ID: 3867, at: 108959315µs
+[Info] Completed ID: 4093, at: 109115601µs
+[Info] Start ID: 3868, at: 109123098µs ; action: Belt5.motor.disable
+[Info] Start ID: 4094, at: 109123255µs ; action: Belt2.stopper2.enable
+[Info] Completed ID: 3868, at: 109225018µs
+[Info] Start ID: 4035, at: 109239889µs ; action: Switch4.switch.disable
+[Info] Start ID: 4034, at: 109239922µs ; action: Belt4.stopper6.enable
+[Info] Start ID: 3871, at: 109239928µs ; action: Belt5.motor.disable
+[Info] Completed ID: 4094, at: 109332706µs
+[Info] Completed ID: 3871, at: 109348254µs
+[Info] Start ID: 4096, at: 109348417µs ; action: Belt1.stopper5.disable
+[Info] Start ID: 4095, at: 109348447µs ; action: Belt1.motor.enable
+[Info] Start ID: 3872, at: 109348546µs ; action: Arm2.clamp.grab
+[Info] Completed ID: 4034, at: 109442814µs
+[Info] Completed ID: 4095, at: 109458320µs
+[Info] Start ID: 4097, at: 109465227µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 4096, at: 109551792µs
+[Info] Start ID: 4098, at: 109556954µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4098, at: 109659424µs
+[Info] Start ID: 4100, at: 109706873µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 4035, at: 109753459µs
+[Info] Completed ID: 3872, at: 109862924µs
+[Info] Start ID: 3873, at: 109863581µs ; action: move Arm2.xyz to Before_Belt5 with speed profile normal
+[Info] Completed ID: 4097, at: 109878802µs
+[Info] Start ID: 4099, at: 109891991µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4099, at: 110001588µs
+[Info] Start ID: 4310, at: 110003738µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4310, at: 110111841µs
+[Info] Start ID: 4319, at: 110122456µs ; action: Arm1.clamp.ungrab
+[Info] Completed ID: 3873, at: 110685462µs
+[Info] Start ID: 3874, at: 110686129µs ; action: move Arm2.xyz to Above_Storage3x5 with speed profile normal
+[Info] Completed ID: 4319, at: 111123037µs
+[Info] Start ID: 4320, at: 111139257µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 4100, at: 111309453µs
+[Info] Start ID: 4102, at: 111309802µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4320, at: 111325004µs
+[Info] Start ID: 4322, at: 111327104µs ; action: move Arm1.xyz to Above_Storage5x2 with speed profile normal
+[Info] Start ID: 4321, at: 111327148µs ; action: Belt1.stopper5.enable
+[Info] Completed ID: 4102, at: 111419514µs
+[Info] Start ID: 4103, at: 111420086µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 4321, at: 111528228µs
+[Info] Start ID: 4323, at: 111542657µs ; action: Belt1.motor.enable
+[Info] Completed ID: 4103, at: 111620806µs
+[Info] Start ID: 4104, at: 111623917µs ; action: Belt2.stopper3.enable
+[Info] Completed ID: 4323, at: 111652741µs
+[Info] Start ID: 4325, at: 111653091µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 3874, at: 111668764µs
+[Info] Start ID: 3875, at: 111669444µs ; action: move Arm2.xyz to At_Storage3x5 with speed profile normal
+[Info] Completed ID: 4104, at: 111838597µs
+[Info] Start ID: 4105, at: 111840030µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4105, at: 111948165µs
+[Info] Start ID: 4106, at: 111953946µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 3875, at: 112735903µs
+[Info] Start ID: 3876, at: 112767876µs ; action: Arm2.clamp.ungrab
+[Info] Completed ID: 3876, at: 113768638µs
+[Info] Start ID: 3877, at: 113769240µs ; action: move Arm2.xyz to Above_Storage3x5 with speed profile normal
+[Info] Completed ID: 4322, at: 113955919µs
+[Info] Start ID: 4324, at: 113956234µs ; action: move Arm1.xyz to At_Storage5x2 with speed profile normal
+[Info] Completed ID: 3877, at: 114839896µs
+[Info] Start ID: 4033, at: 114840610µs ; action: move Arm2.xyz to At_Belt5 with speed profile normal
+[Info] Completed ID: 4324, at: 115025495µs
+[Info] Start ID: 4326, at: 115025727µs ; action: Arm1.clamp.grab
+[Info] Completed ID: 4325, at: 115165469µs
+[Info] Start ID: 4327, at: 115169767µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4327, at: 115275371µs
+[Info] Completed ID: 4106, at: 115462395µs
+[Info] Start ID: 4107, at: 115473359µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4326, at: 115540474µs
+[Info] Start ID: 4328, at: 115552060µs ; action: move Arm1.xyz to Above_Storage5x2 with speed profile normal
+[Info] Completed ID: 4107, at: 115587030µs
+[Info] Start ID: 4108, at: 115591480µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 4108, at: 115806400µs
+[Info] Start ID: 4109, at: 115821226µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4033, at: 115822074µs
+[Info] Completed ID: 4109, at: 115929199µs
+[Info] Start ID: 4110, at: 116023221µs ; action: Belt2.area.traverseDuration1
+[Info] Completed ID: 4328, at: 116610698µs
+[Info] Start ID: 4331, at: 116611050µs ; action: move Arm1.xyz to Before_Belt1 with speed profile normal
+[Info] Completed ID: 4110, at: 116830846µs
+[Info] Start ID: 4111, at: 116831339µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4111, at: 116938232µs
+[Info] Start ID: 4112, at: 116939667µs ; action: Switch2.switch.enable
+[Info] Completed ID: 4112, at: 117451776µs
+[Info] Start ID: 4311, at: 117455881µs ; action: Belt2.stopper2.enable
+[Info] Start ID: 4114, at: 117455911µs ; action: Switch2.switch.disable
+[Info] Completed ID: 4311, at: 117656735µs
+[Info] Start ID: 4330, at: 117665339µs ; action: Belt1.stopper5.disable
+[Info] Start ID: 4329, at: 117665374µs ; action: Belt1.motor.enable
+[Info] Completed ID: 4329, at: 117779346µs
+[Info] Start ID: 4332, at: 117793907µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 4330, at: 117874614µs
+[Info] Start ID: 4333, at: 117877818µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4114, at: 117968788µs
+[Info] Start ID: 4115, at: 117981603µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4333, at: 117984476µs
+[Info] Start ID: 4336, at: 117991031µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 4332, at: 118201144µs
+[Info] Start ID: 4335, at: 118209684µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4335, at: 118324179µs
+[Info] Start ID: 4337, at: 118327203µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4337, at: 118431852µs
+[Info] Completed ID: 4115, at: 118541146µs
+[Info] Start ID: 4116, at: 118541648µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4116, at: 119130794µs
+[Info] Start ID: 4117, at: 119132368µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4331, at: 119253059µs
+[Info] Start ID: 4334, at: 119262284µs ; action: move Arm1.xyz to At_Belt1 with speed profile normal
+[Info] Completed ID: 4336, at: 119595108µs
+[Info] Start ID: 4338, at: 119609976µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4117, at: 119688915µs
+[Info] Start ID: 4119, at: 119689578µs ; action: Switch3.switch.enable
+[Info] Start ID: 4118, at: 119689636µs ; action: move PickPlace.yzMotor to At_Belt with speed profile normal
+[Info] Completed ID: 4338, at: 119720973µs
+[Info] Start ID: 4340, at: 119725152µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 4340, at: 119938679µs
+[Info] Start ID: 4342, at: 119940568µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 4334, at: 120079181µs
+[Info] Completed ID: 4119, at: 120204339µs
+[Info] Completed ID: 4118, at: 120204364µs
+[Info] Start ID: 4339, at: 120240489µs ; action: Arm1.clamp.ungrab
+[Info] Start ID: 4120, at: 120242953µs ; action: PickPlace.vacuum.grab
+[Info] Completed ID: 4120, at: 120243086µs
+[Info] Start ID: 4121, at: 120253908µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4342, at: 120389509µs
+[Info] Start ID: 4345, at: 120392594µs ; action: Turner.gripper.grab
+[Info] Completed ID: 4121, at: 120452778µs
+[Info] Start ID: 4122, at: 120453099µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 4345, at: 120639982µs
+[Info] Start ID: 4347, at: 120658959µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4347, at: 121117170µs
+[Info] Start ID: 4349, at: 121119966µs ; action: Turner.turner.flip_left
+[Info] Completed ID: 4122, at: 121149192µs
+[Info] Start ID: 4123, at: 121149514µs ; action: move PickPlace.yzMotor to At_Table with speed profile normal
+[Info] Completed ID: 4339, at: 121243224µs
+[Info] Start ID: 4341, at: 121243661µs ; action: move Arm1.xyz to Above_Belt1 with speed profile normal
+[Info] Completed ID: 4341, at: 121429029µs
+[Info] Start ID: 4343, at: 121431633µs ; action: Belt1.stopper5.enable
+[Info] Completed ID: 4343, at: 121644430µs
+[Info] Start ID: 4346, at: 121648032µs ; action: Belt1.motor.enable
+[Info] Completed ID: 4123, at: 121659737µs
+[Info] Start ID: 4124, at: 121664015µs ; action: PickPlace.vacuum.ungrab
+[Info] Completed ID: 4124, at: 121664203µs
+[Info] Start ID: 4125, at: 121676594µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 4346, at: 121754613µs
+[Info] Start ID: 4348, at: 121754865µs ; action: Belt1.area.traverseDuration2
+[Info] Completed ID: 4125, at: 121770804µs
+[Info] Start ID: 4126, at: 121774964µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4349, at: 121834041µs
+[Info] Start ID: 4351, at: 121841215µs ; action: move Turner.zMotor to At_Belt with speed profile normal
+[Info] Completed ID: 4351, at: 122288952µs
+[Info] Start ID: 4352, at: 122295196µs ; action: Turner.gripper.ungrab
+[Info] Completed ID: 4126, at: 122460791µs
+[Info] Start ID: 4128, at: 122469342µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4352, at: 122553794µs
+[Info] Start ID: 4353, at: 122560863µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4353, at: 123016343µs
+[Info] Start ID: 4355, at: 123019248µs ; action: Belt2.stopper3.enable
+[Info] Start ID: 4354, at: 123019280µs ; action: Turner.turner.flip_right
+[Info] Completed ID: 4128, at: 123047803µs
+[Info] Start ID: 4130, at: 123048223µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4355, at: 123233474µs
+[Info] Start ID: 4357, at: 123245028µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4357, at: 123356821µs
+[Info] Start ID: 4358, at: 123577680µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 4130, at: 123606595µs
+[Info] Start ID: 4131, at: 123612054µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4354, at: 123730876µs
+[Info] Start ID: 4463, at: 123732890µs ; action: move Turner.zMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4463, at: 123732937µs
+[Info] Completed ID: 4131, at: 124183755µs
+[Info] Start ID: 4134, at: 124192546µs ; action: Switch3.switch.disable
+[Info] Completed ID: 4134, at: 124698992µs
+[Info] Start ID: 4135, at: 124699200µs ; action: Switch5.switch.disable
+[Info] Completed ID: 4135, at: 125210937µs
+[Info] Start ID: 4136, at: 125221606µs ; action: Belt4.motor.enable
+[Info] Completed ID: 4348, at: 125257972µs
+[Info] Start ID: 4350, at: 125273861µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4136, at: 125336520µs
+[Info] Start ID: 4137, at: 125337127µs ; action: Belt4.area.traverseDuration1
+[Info] Completed ID: 4350, at: 125383739µs
+[Info] Completed ID: 4358, at: 127079194µs
+[Info] Start ID: 4359, at: 127081847µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4359, at: 127188938µs
+[Info] Start ID: 4360, at: 127190419µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 4360, at: 127390953µs
+[Info] Start ID: 4362, at: 127406646µs ; action: Belt2.stopper3.disable
+[Info] Start ID: 4361, at: 127406679µs ; action: Belt3.stopper4.enable
+[Info] Completed ID: 4361, at: 127610622µs
+[Info] Completed ID: 4362, at: 127610627µs
+[Info] Start ID: 4363, at: 127624780µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4363, at: 127733500µs
+[Info] Start ID: 4364, at: 127741033µs ; action: Belt2.area.traverseDuration3
+[Info] Completed ID: 4137, at: 130352066µs
+[Info] Start ID: 4138, at: 130355741µs ; action: Belt4.motor.disable
+[Info] Completed ID: 4138, at: 130460562µs
+[Info] Start ID: 4139, at: 130806999µs ; action: Belt4.stopper6.disable
+[Info] Completed ID: 4139, at: 131022804µs
+[Info] Start ID: 4140, at: 131039850µs ; action: Belt5.motor.enable
+[Info] Completed ID: 4140, at: 131148472µs
+[Info] Start ID: 4143, at: 131149402µs ; action: Belt5.sensor.moveToSensor20
+[Info] Completed ID: 4364, at: 131256189µs
+[Info] Start ID: 4365, at: 131256925µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4365, at: 131364420µs
+[Info] Start ID: 4366, at: 131373654µs ; action: Belt3.motor.enable
+[Info] Completed ID: 4366, at: 131487262µs
+[Info] Start ID: 4367, at: 131490532µs ; action: Belt3.area.traverseDuration2
+[Info] Completed ID: 4367, at: 133992320µs
+[Info] Start ID: 4368, at: 134007099µs ; action: Belt3.motor.disable
+[Info] Completed ID: 4368, at: 134118206µs
+[Info] Start ID: 4369, at: 134140259µs ; action: Belt3.stopper4.disable
+[Info] Completed ID: 4143, at: 134226966µs
+[Info] Start ID: 4144, at: 134240652µs ; action: Belt5.motor.disable
+[Info] Completed ID: 4144, at: 134349573µs
+[Info] Completed ID: 4369, at: 134349576µs
+[Info] Start ID: 4312, at: 134356685µs ; action: Switch4.switch.disable
+[Info] Start ID: 4308, at: 134356717µs ; action: Belt4.stopper6.enable
+[Info] Start ID: 4147, at: 134356727µs ; action: Belt5.motor.disable
+[Info] Start ID: 4370, at: 134356893µs ; action: Belt2.stopper2.enable
+[Info] Completed ID: 4147, at: 134459098µs
+[Info] Start ID: 4148, at: 134473063µs ; action: Arm2.clamp.grab
+[Info] Completed ID: 4370, at: 134567692µs
+[Info] Completed ID: 4308, at: 134567688µs
+[Info] Start ID: 4371, at: 134586990µs ; action: Belt1.motor.enable
+[Info] Start ID: 4372, at: 134587024µs ; action: Belt1.stopper5.disable
+[Info] Completed ID: 4371, at: 134692898µs
+[Info] Start ID: 4373, at: 134693439µs ; action: Belt1.area.traverseDuration1
+[Info] Completed ID: 4372, at: 134799870µs
+[Info] Start ID: 4374, at: 134800137µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4312, at: 134862581µs
+[Info] Completed ID: 4374, at: 134909300µs
+[Info] Start ID: 4376, at: 134911936µs ; action: Belt2.area.traverseDuration2
+[Info] Completed ID: 4148, at: 134988003µs
+[Info] Start ID: 4149, at: 134989685µs ; action: move Arm2.xyz to Before_Belt5 with speed profile normal
+[Info] Completed ID: 4373, at: 135097982µs
+[Info] Start ID: 4375, at: 135101700µs ; action: Belt1.motor.disable
+[Info] Completed ID: 4375, at: 135206868µs
+[Info] Start ID: 4459, at: 135207640µs ; action: Belt1.stopper5.disable
+[Info] Completed ID: 4459, at: 135409303µs
+[Info] Completed ID: 4149, at: 135814203µs
+[Info] Start ID: 4150, at: 135824040µs ; action: move Arm2.xyz to Above_Storage2x5 with speed profile normal
+[Info] Completed ID: 4376, at: 136513397µs
+[Info] Start ID: 4378, at: 136513957µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4378, at: 136621603µs
+[Info] Start ID: 4379, at: 136622336µs ; action: Belt2.stopper2.disable
+[Info] Completed ID: 4379, at: 136824965µs
+[Info] Start ID: 4380, at: 136835999µs ; action: Belt2.stopper3.enable
+[Info] Completed ID: 4380, at: 137040916µs
+[Info] Start ID: 4381, at: 137043300µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4381, at: 137149504µs
+[Info] Completed ID: 4150, at: 137149518µs
+[Info] Start ID: 4382, at: 137157237µs ; action: Belt2.area.traverseDuration3
+[Info] Start ID: 4151, at: 137175966µs ; action: move Arm2.xyz to At_Storage2x5 with speed profile normal
+[Info] Completed ID: 4151, at: 138227073µs
+[Info] Start ID: 4152, at: 138242623µs ; action: Arm2.clamp.ungrab
+[Info] Completed ID: 4152, at: 139250573µs
+[Info] Start ID: 4153, at: 139251441µs ; action: move Arm2.xyz to Above_Storage2x5 with speed profile normal
+[Info] Completed ID: 4153, at: 140314543µs
+[Info] Start ID: 4313, at: 140318898µs ; action: move Arm2.xyz to At_Belt5 with speed profile normal
+[Info] Completed ID: 4382, at: 140670674µs
+[Info] Start ID: 4383, at: 140671773µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4383, at: 140779867µs
+[Info] Start ID: 4384, at: 140780135µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 4384, at: 140993471µs
+[Info] Start ID: 4385, at: 140995483µs ; action: Belt2.motor.enable
+[Info] Completed ID: 4385, at: 141102737µs
+[Info] Start ID: 4386, at: 141106845µs ; action: Belt2.area.traverseDuration1
+[Info] Completed ID: 4313, at: 141646694µs
+[Info] Completed ID: 4386, at: 141912777µs
+[Info] Start ID: 4387, at: 141913150µs ; action: Belt2.motor.disable
+[Info] Completed ID: 4387, at: 142023299µs
+[Info] Start ID: 4388, at: 142023683µs ; action: Switch2.switch.enable
+[Info] Completed ID: 4388, at: 142539283µs
+[Info] Start ID: 4460, at: 142539601µs ; action: Belt2.stopper2.disable
+[Info] Start ID: 4390, at: 142539627µs ; action: Switch2.switch.disable
+[Info] Completed ID: 4460, at: 142741373µs
+[Info] Start ID: 4464, at: 142746259µs ; action: Belt2.stopper3.disable
+[Info] Completed ID: 4464, at: 142960859µs
+[Info] Completed ID: 4390, at: 143054297µs
+[Info] Start ID: 4391, at: 143078161µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4391, at: 143640715µs
+[Info] Start ID: 4392, at: 143642646µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4392, at: 144189900µs
+[Info] Start ID: 4393, at: 144213041µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4393, at: 144778066µs
+[Info] Start ID: 4395, at: 144780923µs ; action: Switch3.switch.enable
+[Info] Start ID: 4394, at: 144780950µs ; action: move PickPlace.yzMotor to At_Belt with speed profile normal
+[Info] Completed ID: 4395, at: 145292337µs
+[Info] Completed ID: 4394, at: 145292371µs
+[Info] Start ID: 4396, at: 145295770µs ; action: PickPlace.vacuum.grab
+[Info] Completed ID: 4396, at: 145295905µs
+[Info] Start ID: 4397, at: 145296045µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4397, at: 145478944µs
+[Info] Start ID: 4398, at: 145480396µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 4398, at: 146163389µs
+[Info] Start ID: 4399, at: 146163716µs ; action: move PickPlace.yzMotor to At_Table with speed profile normal
+[Info] Completed ID: 4399, at: 146678659µs
+[Info] Start ID: 4400, at: 146681222µs ; action: PickPlace.vacuum.ungrab
+[Info] Completed ID: 4400, at: 146681415µs
+[Info] Start ID: 4401, at: 146684745µs ; action: move PickPlace.yzMotor to Above_Table with speed profile normal
+[Info] Completed ID: 4401, at: 146756715µs
+[Info] Start ID: 4402, at: 146756987µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4402, at: 147440463µs
+[Info] Start ID: 4461, at: 147442346µs ; action: move PickPlace.yzMotor to At_Belt with speed profile normal
+[Info] Start ID: 4404, at: 147442373µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4461, at: 147954859µs
+[Info] Start ID: 4465, at: 147956142µs ; action: move PickPlace.yzMotor to Above_Belt with speed profile normal
+[Info] Completed ID: 4404, at: 148015574µs
+[Info] Start ID: 4406, at: 148016081µs ; action: IndexingTable2.aligner.alignWithOther
+[Info] Completed ID: 4465, at: 148154124µs
+[Info] Completed ID: 4406, at: 148577470µs
+[Info] Start ID: 4407, at: 148578020µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Completed ID: 4407, at: 149153342µs
+[Info] Start ID: 4458, at: 149153590µs ; action: IndexingTable2.aligner.alignWithBelt
+[Info] Start ID: 4409, at: 149153620µs ; action: Switch3.switch.disable
+[Info] Completed ID: 4458, at: 149153636µs
+[Info] Completed ID: 4409, at: 149666979µs
+[Info] Start ID: 4411, at: 149667278µs ; action: Switch5.switch.disable
+[Info] Completed ID: 4411, at: 150177355µs
+[Info] Start ID: 4412, at: 150183362µs ; action: Belt4.motor.enable
+[Info] Completed ID: 4412, at: 150285064µs
+[Info] Start ID: 4413, at: 150285288µs ; action: Belt4.area.traverseDuration1
+[Info] Completed ID: 4413, at: 155300594µs
+[Info] Start ID: 4414, at: 155300863µs ; action: Belt4.motor.disable
+[Info] Completed ID: 4414, at: 155411639µs
+[Info] Start ID: 4415, at: 155411860µs ; action: Belt4.stopper6.disable
+[Info] Completed ID: 4415, at: 155613115µs
+[Info] Start ID: 4416, at: 155613391µs ; action: Belt5.motor.enable
+[Info] Completed ID: 4416, at: 155721648µs
+[Info] Start ID: 4419, at: 155721930µs ; action: Belt5.sensor.moveToSensor20
+[Info] Completed ID: 4419, at: 158802173µs
+[Info] Start ID: 4420, at: 158802525µs ; action: Belt5.motor.disable
+[Info] Completed ID: 4420, at: 158910662µs
+[Info] Start ID: 4423, at: 158910929µs ; action: Belt5.motor.disable
+[Info] Completed ID: 4423, at: 159020154µs
+[Info] Start ID: 4424, at: 159020332µs ; action: Arm2.clamp.grab
+[Info] Completed ID: 4424, at: 159533575µs
+[Info] Start ID: 4425, at: 159534426µs ; action: move Arm2.xyz to Before_Belt5 with speed profile normal
+[Info] Completed ID: 4425, at: 160348164µs
+[Info] Start ID: 4426, at: 160348338µs ; action: move Arm2.xyz to Above_Storage1x5 with speed profile normal
+[Info] Completed ID: 4426, at: 162046289µs
+[Info] Start ID: 4427, at: 162046674µs ; action: move Arm2.xyz to At_Storage1x5 with speed profile normal
+[Info] Completed ID: 4427, at: 163115293µs
+[Info] Start ID: 4428, at: 163115537µs ; action: Arm2.clamp.ungrab
+[Info] Completed ID: 4428, at: 164125740µs
+[Info] Start ID: 4429, at: 164125914µs ; action: move Arm2.xyz to Above_Storage1x5 with speed profile normal
+[Info] Completed ID: 4429, at: 165197449µs
+[Info] Connection closing...
+
+[Info] 
+ ========================================= Connection Closed ========================================== 
+[2025-02-14 14:10:14] [disconnect] Disconnect close local:[1000,End by user] remote:[1000,End by user]

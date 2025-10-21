@@ -1,0 +1,28 @@
+digraph BringPieceFromStopper5ToStopper2 {
+    N204 [label="CBelt2" tooltip="claim Belt2" shape=box style=filled fillcolor=deepskyblue];
+    N203 [label="CBelt1" tooltip="claim Belt1" shape=box style=filled fillcolor=deepskyblue];
+    N205 [label="Stop2Enable" tooltip="Belt2.stopper2.enable" shape=ellipse style=filled fillcolor=gold];
+    N207 [label="Stop5Disable" tooltip="Belt1.stopper5.disable" shape=ellipse style=filled fillcolor=gold];
+    N208 [label="Belt1Enable" tooltip="Belt1.motor.enable" shape=ellipse style=filled fillcolor=gold];
+    N209 [label="Belt2Enable" tooltip="Belt2.motor.enable" shape=ellipse style=filled fillcolor=gold];
+    N212 [label="Belt1Move" tooltip="Belt1.movebeltshort.traverse" shape=ellipse style=filled fillcolor=gold];
+    N213 [label="Belt2Move" tooltip="Belt2.area.traverseMiddle" shape=ellipse style=filled fillcolor=gold];
+    N210 [label="Belt1Disable" tooltip="Belt1.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N211 [label="Belt2Disable" tooltip="Belt2.motor.disable" shape=ellipse style=filled fillcolor=gold];
+    N214 [label="RBelt1" tooltip="release Belt1" shape=box style=filled fillcolor=darkolivegreen1];
+    N206 [label="Stop2Disable" tooltip="Belt2.stopper2.disable" shape=ellipse style=filled fillcolor=gold];
+    N215 [label="RBelt2" tooltip="release Belt2" shape=box style=filled fillcolor=darkolivegreen1];
+    N204 -> N205;
+    N203 -> N207;
+    N203 -> N208;
+    N205 -> N207;
+    N205 -> N208;
+    N207 -> N209;
+    N208 -> N212;
+    N209 -> N213;
+    N212 -> N210;
+    N213 -> N211;
+    N210 -> N214;
+    N211 -> N206;
+    N206 -> N215;
+}

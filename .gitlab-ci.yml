@@ -1,0 +1,36 @@
+stages:
+  - build
+
+before_script:
+  # Install CMake
+  - DEBIAN_FRONTEND=noninteractive apt-get update
+  - DEBIAN_FRONTEND=noninteractive apt-get -y install software-properties-common libcurl4-openssl-dev libssl-dev
+  - DEBIAN_FRONTEND=noninteractive add-apt-repository ppa:ubuntu-toolchain-r/test
+  - DEBIAN_FRONTEND=noninteractive apt-get update
+  - DEBIAN_FRONTEND=noninteractive apt -y install wget g++-13
+  - wget -q -O cmake.sh https://github.com/Kitware/CMake/releases/download/v3.24.0/cmake-3.24.0-linux-x86_64.sh
+  - sh cmake.sh --skip-license --prefix=/usr/local
+  - g++ --version
+
+# Job to build the ActionController project
+build_action_controller:
+  stage: build
+  tags:
+    - Ubuntu2004-64bit
+  script:
+    - mkdir -p ActionController/build
+    - cd ActionController/build
+    - CC=gcc-13 CXX=g++-13 cmake -DBUILD_TOOLS=ON -DWITH_OPENTELEMETRY=ON ..
+    - CC=gcc-13 CXX=g++-13 cmake --build .
+
+
+# Job to build the ActivityExecutionEngine project
+build_activity_execution_engine:
+  stage: build
+  tags:
+    - Ubuntu2004-64bit
+  script:
+    - mkdir -p ActivityExecutionEngine/build
+    - cd ActivityExecutionEngine/build
+    - CC=gcc-13 CXX=g++-13 cmake _DWITH_OPENTELEMETRY=ON ..
+    - CC=gcc-13 CXX=g++-13 cmake --build .

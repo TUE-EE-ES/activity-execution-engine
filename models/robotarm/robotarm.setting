@@ -1,0 +1,29 @@
+import "robotarm.machine"
+
+RobotArm.robotBase {
+	Timings {
+		moveToPos1 = 2
+		moveToPos2 = 2
+	}
+}
+
+RobotArm.joint1 {
+	Timings {
+		extend = 2
+		retract = 2
+	}
+}
+
+RobotArm.joint2 {
+	Timings {
+		extend = 2
+		retract = 2
+	}
+}
+
+RobotArm.gripper {
+	Timings {
+		open = 2
+		close = 2
+	}
+}

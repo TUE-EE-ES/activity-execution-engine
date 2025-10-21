@@ -1,0 +1,581 @@
+import "xcps.machine"
+
+activity TTInit {
+	prerequisites {
+		Turner.zMotor at At_Belt
+	}
+	
+	actions {
+		CTable1: claim IndexingTable1
+		CTable2: claim IndexingTable2
+		CStop1: claim Stopper1
+		CStop2: claim Stopper2
+		CStop3: claim Stopper3
+		CStop5: claim Stopper5
+		CTurner: claim Turner
+		CBelt1 : claim Belt1
+		CBelt2 : claim Belt2
+
+		Align1: IndexingTable1.aligner.alignWithBelt
+		Align2: IndexingTable2.aligner.alignWithBelt
+		DisableStop1: Stopper1.stopper.disable
+		DisableStop2: Stopper2.stopper.disable
+		DisableStop3: Stopper3.stopper.disable
+		EnableStop5: Stopper5.stopper.enable
+
+		Up : move Turner.zMotor to Above_Belt with speed profile normal
+
+		RTable1: release IndexingTable1
+		RTable2: release IndexingTable2
+		RStop1: release Stopper1
+		RStop2: release Stopper2
+		RStop3: release Stopper3
+		RStop5: release Stopper5
+		RTurner: release Turner
+		RBelt1 : release Belt1
+		RBelt2 : release Belt2
+	}
+	action flow {
+		CTable1	-> Align1		-> |s1 -> RTable1
+		CTable2	-> Align2		-> |s1 -> RTable2
+		CStop1	-> DisableStop1	-> |s1 -> RStop1
+		CStop2	-> DisableStop2	-> |s1 -> RStop2
+		CStop3	-> DisableStop3	-> |s1 -> RStop3
+		CStop5	-> EnableStop5	-> |s1 -> RStop5
+		CTurner -> Up			-> |s1 -> RTurner
+		CBelt1  -> 				   |s1 -> RBelt1
+		CBelt2  -> 				   |s1 -> RBelt2
+	}
+}
+
+activity TTInputTopInvertedFrom1x1 {
+	prerequisites{
+		Arm1.XYZ at Home
+	}
+	actions {
+		CArm : claim Arm1
+		CBelt1 : claim Belt1
+		
+		Above1x1_1 : move Arm1.XYZ to Above_Storage1x1 with speed profile normal
+		Above1x1_2 : move Arm1.XYZ to Above_Storage1x1 with speed profile normal
+		At1x1 : move Arm1.XYZ to At_Storage1x1 with speed profile normal
+		Clamp : Arm1.Clamp.grab
+		Unclamp : Arm1.Clamp.ungrab
+		Belt1Enable : Belt1.motor.enable
+		Belt1Move : Belt1.movebeltshort.traverse
+		Belt1Disable : Belt1.motor.disable
+		Before_Belt1 : move Arm1.XYZ to Before_Belt1 with speed profile normal
+		AtBelt1 : move Arm1.XYZ to At_Belt1 with speed profile normal
+		Above_Belt1 : move Arm1.XYZ to Above_Belt1 with speed profile normal
+
+		RArm: release Arm1
+		RBelt1: release Belt1
+	}
+	action flow {
+		CArm -> Above1x1_1 -> At1x1 ->Clamp -> Above1x1_2 -> Before_Belt1 -> AtBelt1 -> |s1 -> Unclamp -> Above_Belt1 ->				   |s2 -> RArm
+																			  CBelt1 -> |s1				  								   |s2 -> RBelt1
+																						|s1 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s2
+	}
+}
+
+activity TTInputTopInvertedFrom2x1 {
+	prerequisites{
+		Arm1.XYZ at At_Belt1
+	}
+	actions {
+		CArm : claim Arm1
+		CBelt1 : claim Belt1
+		
+		Above2x1_1 : move Arm1.XYZ to Above_Storage2x1 with speed profile normal
+		Above2x1_2 : move Arm1.XYZ to Above_Storage2x1 with speed profile normal
+		At2x1 : move Arm1.XYZ to At_Storage2x1 with speed profile normal
+		Clamp : Arm1.Clamp.grab
+		Unclamp : Arm1.Clamp.ungrab
+		Belt1Enable : Belt1.motor.enable
+		Belt1Move : Belt1.movebeltshort.traverse
+		Belt1Disable : Belt1.motor.disable
+		Before_Belt1 : move Arm1.XYZ to Before_Belt1 with speed profile normal
+		AtBelt1 : move Arm1.XYZ to At_Belt1 with speed profile normal
+		Above_Belt1 : move Arm1.XYZ to Above_Belt1 with speed profile normal
+
+		RArm: release Arm1
+		RBelt1: release Belt1
+	}
+	action flow {
+		CArm -> Above2x1_1 -> At2x1 ->Clamp -> Above2x1_2 -> Before_Belt1 -> AtBelt1 -> |s1 -> Unclamp -> Above_Belt1 ->				   |s2 -> RArm
+																			  CBelt1 -> |s1				  								   |s2 -> RBelt1
+																						|s1 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s2
+	}
+}
+
+activity TTInputTopInvertedFrom3x1 {
+	prerequisites{
+		Arm1.XYZ at At_Belt1
+	}
+	actions {
+		CArm : claim Arm1
+		CBelt1 : claim Belt1
+		
+		Above3x1_1 : move Arm1.XYZ to Above_Storage3x1 with speed profile normal
+		Above3x1_2 : move Arm1.XYZ to Above_Storage3x1 with speed profile normal
+		At3x1 : move Arm1.XYZ to At_Storage3x1 with speed profile normal
+		Clamp : Arm1.Clamp.grab
+		Unclamp : Arm1.Clamp.ungrab
+		Belt1Enable : Belt1.motor.enable
+		Belt1Move : Belt1.movebeltshort.traverse
+		Belt1Disable : Belt1.motor.disable
+		Before_Belt1 : move Arm1.XYZ to Before_Belt1 with speed profile normal
+		AtBelt1 : move Arm1.XYZ to At_Belt1 with speed profile normal
+		Above_Belt1 : move Arm1.XYZ to Above_Belt1 with speed profile normal
+
+		RArm: release Arm1
+		RBelt1: release Belt1
+	}
+	action flow {
+		CArm -> Above3x1_1 -> At3x1 ->Clamp -> Above3x1_2 -> Before_Belt1 -> AtBelt1 -> |s1 -> Unclamp -> Above_Belt1 ->				   |s2 -> RArm
+																			  CBelt1 -> |s1				  								   |s2 -> RBelt1
+																						|s1 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s2
+	}
+}
+
+activity TTInputBottomFrom1x2 {
+	prerequisites{
+		Arm1.XYZ at At_Belt1
+	}
+	actions {
+		CArm : claim Arm1
+		CStop5 : claim Stopper5
+		CBelt1 : claim Belt1
+		
+		Belt1Enable : Belt1.motor.enable
+		Belt1Move : Belt1.movebeltlong.traverse
+		Belt1Disable : Belt1.motor.disable
+		
+		Above1x2_1 : move Arm1.XYZ to Above_Storage1x2 with speed profile normal
+		Above1x2_2 : move Arm1.XYZ to Above_Storage1x2 with speed profile normal
+		At1x2 : move Arm1.XYZ to At_Storage1x2 with speed profile normal
+		Clamp : Arm1.Clamp.grab
+		Unclamp : Arm1.Clamp.ungrab
+		Before_Belt1 : move Arm1.XYZ to Before_Belt1 with speed profile normal
+		AtBelt1 : move Arm1.XYZ to At_Belt1 with speed profile normal
+		Above_Belt1 : move Arm1.XYZ to Above_Belt1 with speed profile normal
+		
+		RArm: release Arm1
+		RStop5 : release Stopper5
+		RBelt1 : release Belt1
+	}
+	action flow {
+		CArm -> Above1x2_1 -> At1x2 ->Clamp -> Above1x2_2 -> Before_Belt1 -> AtBelt1 -> |s1 -> Unclamp -> Above_Belt1 ->  |s2 -> RArm
+																												CBelt1 -> |s2 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s4 -> RBelt1
+																												CStop5 -> |s2 ->                  							 |s4 -> RStop5
+	}
+}
+
+activity TTInputBottomFrom2x2 {
+	prerequisites{
+		Arm1.XYZ at At_Belt1
+	}
+	actions {
+		CArm : claim Arm1
+		CBelt1 : claim Belt1
+		
+		Above2x2_1 : move Arm1.XYZ to Above_Storage2x2 with speed profile normal
+		Above2x2_2 : move Arm1.XYZ to Above_Storage2x2 with speed profile normal
+		At2x2 : move Arm1.XYZ to At_Storage2x2 with speed profile normal
+		Clamp : Arm1.Clamp.grab
+		Unclamp : Arm1.Clamp.ungrab
+		Belt1Enable : Belt1.motor.enable
+		Belt1Move : Belt1.movebeltshort.traverse
+		Belt1Disable : Belt1.motor.disable
+		Before_Belt1 : move Arm1.XYZ to Before_Belt1 with speed profile normal
+		AtBelt1 : move Arm1.XYZ to At_Belt1 with speed profile normal
+		Above_Belt1 : move Arm1.XYZ to Above_Belt1 with speed profile normal
+		
+		RArm: release Arm1
+		RBelt1: release Belt1
+	}
+	action flow {
+		CArm -> Above2x2_1 -> At2x2 ->Clamp -> Above2x2_2 -> Before_Belt1 -> AtBelt1 -> |s1 -> Unclamp -> Above_Belt1 ->				   |s2 -> RArm
+																			  CBelt1 -> |s1				  								   |s2 -> RBelt1
+																						|s1 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s2
+	}
+}
+
+activity TTInputBottomFrom3x2 {
+	prerequisites{
+		Arm1.XYZ at At_Belt1
+	}
+	actions {
+		CArm : claim Arm1
+		CBelt1 : claim Belt1
+		
+		Above3x2_1 : move Arm1.XYZ to Above_Storage3x2 with speed profile normal
+		Above3x2_2 : move Arm1.XYZ to Above_Storage3x2 with speed profile normal
+		At3x2 : move Arm1.XYZ to At_Storage3x2 with speed profile normal
+		Clamp : Arm1.Clamp.grab
+		Unclamp : Arm1.Clamp.ungrab
+		Belt1Enable : Belt1.motor.enable
+		Belt1Move : Belt1.movebeltshort.traverse
+		Belt1Disable : Belt1.motor.disable
+		Before_Belt1 : move Arm1.XYZ to Before_Belt1 with speed profile normal
+		AtBelt1 : move Arm1.XYZ to At_Belt1 with speed profile normal
+		Above_Belt1 : move Arm1.XYZ to Above_Belt1 with speed profile normal
+		
+		RArm: release Arm1
+		RBelt1: release Belt1
+	}
+	action flow {
+		CArm -> Above3x2_1 -> At3x2 ->Clamp -> Above3x2_2 -> Before_Belt1 -> AtBelt1 -> |s1 -> Unclamp -> Above_Belt1 ->				   |s2 -> RArm
+																			  CBelt1 -> |s1				  								   |s2 -> RBelt1
+																						|s1 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s2
+	}
+}
+
+activity TTTopGoToStopper5 {
+	actions {
+		CStop5 : claim Stopper5
+		CBelt1 : claim Belt1
+		CArm : claim Arm1
+		
+		Belt1Enable : Belt1.motor.enable
+		Belt1Move : Belt1.movebeltlong.traverse
+		Belt1Disable : Belt1.motor.disable
+		
+		RStop5 : release Stopper5
+		RBelt1 : release Belt1
+		RArm : release Arm1
+	}
+	
+	action flow {
+		CBelt1 -> |s1 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s4 -> RBelt1
+		CStop5 -> |s1 ->                  							 |s4 -> RStop5
+		CArm   -> |s1 -> RArm
+	}
+}
+
+activity TTTopGoToStopper2 {
+	actions {
+		CStop2 : claim Stopper2
+		CStop5 : claim Stopper5
+		CBelt1 : claim Belt1
+		CBelt2 : claim Belt2
+
+		Stop2Enable: Stopper2.stopper.enable
+		Stop2Disable: Stopper2.stopper.disable	
+		Stop5Enable: Stopper5.stopper.enable
+		Stop5Disable: Stopper5.stopper.disable	
+		Belt1Enable : Belt1.motor.enable
+		Belt2Enable : Belt2.motor.enable
+		Belt1Disable : Belt1.motor.disable
+		Belt2Disable : Belt2.motor.disable
+		Belt1Move : Belt1.movebeltshort.traverse
+		Belt2Move_1 : Belt2.movebeltshort.traverse
+		Belt2Move_2 : Belt2.movebeltshort.traverse
+		
+		RStop2 : release Stopper2
+		RStop5 : release Stopper5
+		RBelt1 : release Belt1
+		RBelt2 : release Belt2
+	}
+	action flow {
+		CBelt1 -> |s1 -> Belt1Enable -> Belt1Move -> Belt1Disable -> |s2 -> RBelt1
+		CBelt2 -> |s1 -> Belt2Enable -> Belt2Move_1 -> Belt2Move_2 -> Belt2Disable -> |s3 -> RBelt2
+		CStop2 -> |s1 -> Stop2Enable ->								 				  |s3 -> Stop2Disable -> RStop2
+		CStop5 -> |s1 -> Stop5Disable ->							 |s2 -> Stop5Enable -> RStop5
+	}
+	
+}
+
+activity TTTurnerTurnTop {
+	prerequisites{
+		Turner.zMotor at Above_Belt
+	}
+	actions {
+		CTurner : claim Turner
+		CStop2: claim Stopper2
+		CBelt2 : claim Belt2
+
+		Left : Turner.turner.flip_left
+		Right : Turner.turner.flip_right
+		Up_1 : move Turner.zMotor to Above_Belt with speed profile normal
+		Up_2 : move Turner.zMotor to Above_Belt with speed profile normal
+		Down_1 : move Turner.zMotor to At_Belt with speed profile normal
+		Down_2 : move Turner.zMotor to At_Belt with speed profile normal
+		Grab : Turner.gripper.grab
+		Release : Turner.gripper.ungrab
+
+		RTurner : release Turner
+		RStop2: release Stopper2
+		RBelt2 : release Belt2
+	}
+	action flow {
+		CTurner -> |s1 -> Down_1 -> Grab -> Up_1 -> Left -> Down_2 -> Release -> |s2 -> Up_2 -> |s3 -> Right -> RTurner
+		CStop2  -> |s1                                                                       ->   |s3 -> RStop2
+		CBelt2	-> |s1  													->	 |s2 -> RBelt2	
+	}
+}
+
+activity TTTurnerGrip {
+	prerequisites{
+		Turner.zMotor at Above_Belt
+	}
+	actions {
+		CTurner : claim Turner
+		CStop2: claim Stopper2
+		CBelt2 : claim Belt2
+
+		Up_1 : move Turner.zMotor to Above_Belt with speed profile normal
+		Down_1 : move Turner.zMotor to At_Belt with speed profile normal
+		Grab : Turner.gripper.grab
+		
+		RTurner : release Turner
+		RStop2: release Stopper2
+		RBelt2 : release Belt2
+	}
+	action flow {
+		CTurner -> |s1 -> Down_1 -> Grab -> Up_1 -> |s2 -> |s3 -> RTurner
+		CStop2  -> |s1                                     |s3 -> RStop2
+		CBelt2	-> |s1  							|s2 -> RBelt2	
+	}
+}
+
+activity TTGoFromTurnerToStopper3 {
+	actions {
+		CTurner : claim Turner
+		CStop3 : claim Stopper3
+		CBelt2 : claim Belt2
+		
+		Stop3Enable: Stopper3.stopper.enable
+		Stop3Disable: Stopper3.stopper.disable
+		Belt2Enable : Belt2.motor.enable
+		Belt2Disable : Belt2.motor.disable
+		Belt2Move : Belt2.movebeltlong.traverse
+
+		RTurner: release Turner
+		RStop3: release Stopper3
+		RBelt2 : release Belt2
+	}
+	action flow {
+		CBelt2	-> |s1 -> Belt2Enable -> |s2 -> Belt2Move -> |s3 -> Belt2Disable -> |s4 -> RBelt2
+		CStop3	-> |s1 -> Stop3Enable -> |s2				 |s3 -> Stop3Disable -> |s4 -> RStop3
+		CTurner	-> |s1 -> 															|s4 -> RTurner
+	}
+}
+
+activity TTBottomGofromSt3ToTable2 {
+
+	actions {
+		CSwitch2: claim Switch2
+		CTable2: claim IndexingTable2
+		CStop3: claim Stopper3
+		CBelt2 : claim Belt2
+
+		Switch2Enable: Switch2.switch.enable
+		Switch2Disable: Switch2.switch.disable
+		Belt2Enable : Belt2.motor.enable
+		Belt2Disable : Belt2.motor.disable
+		Belt2Move : Belt2.movebeltshort.traverse
+
+		RStop3: release Stopper3
+		RTable2: release IndexingTable2
+		RSwitch2: release Switch2
+		RBelt2 : release Belt2
+	}
+	action flow {
+		CSwitch2	-> |s1 -> Belt2Enable -> Belt2Move -> Belt2Disable -> |s2 -> Switch2Enable -> |s3 -> Switch2Disable -> RSwitch2
+		CTable2		-> |s1 -> 																	  |s3 -> RTable2
+		CStop3		-> |s1 -> 											  |s2 -> RStop3
+		CBelt2		-> |s1 -> 																	  |s3 -> RBelt2
+	}
+}
+
+activity TTAlignTable2WithBelt {
+
+	actions {
+		C1: claim IndexingTable2
+		A1: IndexingTable2.aligner.alignWithBelt
+		R1: release IndexingTable2
+	}
+	action flow {
+		C1 -> A1 -> R1
+	}
+}
+
+
+activity TTAlignTable2WithPickPlace {
+	actions {
+		C1: claim IndexingTable2
+		A1: IndexingTable2.aligner.alignWithOther
+		R1: release IndexingTable2
+	}
+	action flow {
+		C1 -> A1 -> R1
+	}
+}
+
+
+activity TTTurnerTurn {
+	prerequisites{
+		Turner.zMotor at Above_Belt
+	}
+	actions {
+		CTurner : claim Turner
+		CStop2: claim Stopper2
+		CBelt2 : claim Belt2
+
+		Left : Turner.turner.flip_left
+		Right : Turner.turner.flip_right
+		Up_1 : move Turner.zMotor to Above_Belt with speed profile normal
+		Up_2 : move Turner.zMotor to Above_Belt with speed profile normal
+		Down_1 : move Turner.zMotor to At_Belt with speed profile normal
+		Down_2 : move Turner.zMotor to At_Belt with speed profile normal
+		Grab : Turner.gripper.grab
+		Release : Turner.gripper.ungrab
+
+		RTurner : release Turner
+		RStop2: release Stopper2
+		RBelt2 : release Belt2
+	}
+	action flow {
+		CTurner -> |s1 -> Down_1 -> Grab -> Up_1 -> Left -> Down_2 -> Release -> |s2 -> Up_2 -> |s3 -> Right -> RTurner
+		CStop2  -> |s1                                                                       ->   |s3 -> RStop2
+		CBelt2	-> |s1  													->	 |s2 -> RBelt2	
+	}
+}
+
+
+activity TTGoFromStopper3ToStopper4 {
+	actions {
+		CStop3 : claim Stopper3
+		CStop4 : claim Stopper4
+		CBelt3 : claim Belt3
+		CBelt2 : claim Belt2
+		CSwitch2 : claim Switch2
+		
+		Belt2Enable : Belt2.motor.enable
+		Belt2Move : Belt2.movebeltlong.traverse
+		Belt2Disable : Belt2.motor.disable
+
+		Switch2Disable : Switch2.switch.disable
+		Stop3Disable : Stopper3.stopper.disable
+		Stop4Disable : Stopper4.stopper.disable
+		Stop4Enable : Stopper4.stopper.enable
+
+		Belt3Enable : Belt3.motor.enable
+		Belt3Move : Belt3.movebeltlong.traverse
+		Belt3Disable : Belt3.motor.disable
+		
+		RStop3 : release Stopper3
+		RStop4 : release Stopper4
+		RBelt2 : release Belt2
+		RBelt3 : release Belt3
+		RSwitch2 : release Switch2
+	}
+	
+	action flow {
+		CBelt2 -> 						|s1 -> Belt2Enable -> Belt2Move -> Belt2Disable -> 	|s4 -> RBelt2
+		CBelt3 -> 						|s1 -> Belt3Enable -> Belt3Move -> Belt3Disable -> 	|s4 -> RBelt3
+		CStop3 -> Stop3Disable ->		|s1 ->                  							|s4 -> RStop3
+		CStop4 -> Stop4Enable ->		|s1 ->                  							|s4 -> Stop4Disable -> RStop4
+		CSwitch2 -> Switch2Disable -> 	|s1 ->                  							|s4 -> RSwitch2
+	}
+}
+
+
+activity TMove2x2To1x2 {
+	prerequisites{
+		Arm2.XYZ at Above_Storage3x2
+	}
+	actions {
+		CArm : claim Arm2
+		
+		
+		Above1x2_1 : move Arm2.XYZ to Above_Storage1x2 with speed profile normal
+		Above1x2_2 : move Arm2.XYZ to Above_Storage1x2 with speed profile normal
+		Above2x2_1 : move Arm2.XYZ to Above_Storage2x2 with speed profile normal
+		Above2x2_2 : move Arm2.XYZ to Above_Storage2x2 with speed profile normal
+		
+		At1x2 : move Arm2.XYZ to At_Storage1x2 with speed profile normal
+		At2x2 : move Arm2.XYZ to At_Storage2x2 with speed profile normal
+		
+		Clamp2x2 : Arm2.Clamp.grab
+		Unclamp1x2 : Arm2.Clamp.ungrab
+		
+		RArm: release Arm2
+		
+	}
+	action flow {
+		CArm -> Above2x2_1 -> At2x2 -> Clamp2x2 -> Above2x2_2 -> Above1x2_1 -> At1x2 -> Unclamp1x2 -> Above1x2_2 -> RArm
+	}
+}
+
+activity TMove3x2To2x2 {
+	prerequisites{
+		Arm2.XYZ at Above_Storage3x2
+	}
+	actions {
+		CArm : claim Arm2
+		
+		
+		Above2x2_1 : move Arm2.XYZ to Above_Storage2x2 with speed profile normal
+		Above2x2_2 : move Arm2.XYZ to Above_Storage2x2 with speed profile normal
+		Above3x2_1 : move Arm2.XYZ to Above_Storage3x2 with speed profile normal
+		Above3x2_2 : move Arm2.XYZ to Above_Storage3x2 with speed profile normal
+		
+		At2x2 : move Arm2.XYZ to At_Storage2x2 with speed profile normal
+		At3x2 : move Arm2.XYZ to At_Storage3x2 with speed profile normal
+		
+		Clamp3x2 : Arm2.Clamp.grab
+		Unclamp2x2 : Arm2.Clamp.ungrab
+		
+		RArm: release Arm2
+		
+	}
+	action flow {
+		CArm -> Above3x2_1 -> At3x2 -> Clamp3x2 -> Above3x2_2 -> Above2x2_1 -> At2x2 -> Unclamp2x2 -> Above2x2_2 -> RArm
+	}
+}
+
+activity TTPickPlacePick {
+	prerequisites{
+		PickPlace.yzMotor at Above_Belt
+	}
+	actions {
+		CPickPlace : claim PickPlace
+		CBelt3 : claim Belt3
+
+		Up : move PickPlace.yzMotor to Above_Belt with speed profile normal
+		Down : move PickPlace.yzMotor to At_Belt with speed profile normal
+		Grab : PickPlace.vacuum.grab
+		Belt3Disable : Belt3.motor.disable
+
+		RPickPlace : release PickPlace
+		RBelt3 : release Belt3
+	}
+	action flow {
+		CPickPlace 					-> |s1 -> Down -> Grab -> Up -> |s2 -> RPickPlace
+		CBelt3 -> Belt3Disable		-> |s1  					 ->	|s2 -> RBelt3	
+	}
+}
+
+activity TTPickPlaceUnPick {
+	prerequisites{
+		PickPlace.yzMotor at Above_Belt
+	}
+	actions {
+		CPickPlace : claim PickPlace
+		CBelt3 : claim Belt3
+
+		Up : move PickPlace.yzMotor to Above_Belt with speed profile normal
+		Down : move PickPlace.yzMotor to At_Belt with speed profile normal
+		UnGrab : PickPlace.vacuum.ungrab
+		Belt3Disable : Belt3.motor.disable
+
+		RPickPlace : release PickPlace
+		RBelt3 : release Belt3
+	}
+	action flow {
+		CPickPlace 				-> |s1 -> Down -> UnGrab -> Up 	-> |s2 -> RPickPlace
+		CBelt3 -> Belt3Disable	-> |s1	 					 	-> |s2 -> RBelt3	
+	}
+}
